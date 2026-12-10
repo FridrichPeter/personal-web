@@ -833,6 +833,7 @@
       text-underline-offset: 3px;
     }
     .card-link:hover { color: var(--accent); }
+    .card-link + .card-link { margin-top: 8px; }
     .inline-link { color: var(--band-accent); text-decoration: underline; text-underline-offset: 3px; }
 
     .featured { grid-column: span 2; }
@@ -988,6 +989,189 @@
     }
     .footer a:hover { color: var(--accent); }
 
+    /* ---------- Project media & gallery ---------- */
+    html { scrollbar-gutter: stable; }
+    html.g-open { overflow: hidden; }
+
+    .card-media {
+      position: relative;
+      display: block;
+      width: calc(100% + 56px);
+      margin: -28px -28px 22px;
+      padding: 0;
+      overflow: hidden;
+      border: 0;
+      border-bottom: 1px solid var(--line);
+      border-radius: calc(var(--radius) - 1px) calc(var(--radius) - 1px) 0 0;
+      background: var(--bg);
+      cursor: zoom-in;
+    }
+    .card-media:focus-visible { outline-offset: -4px; }
+    .card-media img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 2.8 / 1;
+      object-fit: cover;
+      object-position: left top;
+      transition: transform 0.5s ease;
+    }
+    .card-media:hover img { transform: scale(1.025); }
+    .media-badge {
+      position: absolute;
+      right: 14px;
+      bottom: 14px;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(14, 28, 34, 0.84);
+      color: #fff;
+      font-family: var(--mono);
+      font-size: 0.74rem;
+      font-weight: 700;
+      -webkit-backdrop-filter: blur(6px);
+      backdrop-filter: blur(6px);
+    }
+    .media-badge svg {
+      width: 14px;
+      height: 14px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    button.card-link {
+      padding: 0;
+      border: 0;
+      background: none;
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    .wide {
+      grid-column: 1 / -1;
+      display: grid;
+      grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+      gap: 12px 40px;
+      align-items: center;
+    }
+    .wide .card-aside { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; }
+    .wide .chips { margin-top: 0; }
+    .wide .card-meta { padding-top: 0; margin-top: 0; }
+
+    /* Projects: a wide and a narrow column, cards keep their natural height (no stretched empty space) */
+    @media (min-width: 961px) {
+      .projects-grid { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); align-items: start; }
+      .pg-col { display: flex; flex-direction: column; gap: 18px; }
+    }
+
+    .gallery {
+      width: min(1400px, 96vw);
+      max-width: none;
+      max-height: 94vh;
+      padding: 0;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      background: var(--paper);
+      color: var(--ink);
+      box-shadow: 0 40px 100px -30px rgba(0, 0, 0, 0.65);
+    }
+    .gallery[open] {
+      display: grid;
+      grid-template-rows: auto minmax(0, 1fr) auto;
+      animation: g-in 0.22s ease;
+    }
+    .gallery::backdrop {
+      background: rgba(6, 12, 15, 0.74);
+      -webkit-backdrop-filter: blur(3px);
+      backdrop-filter: blur(3px);
+    }
+    @keyframes g-in { from { opacity: 0; transform: translateY(10px) scale(0.985); } }
+    .g-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 12px 14px 12px 24px;
+      border-bottom: 1px solid var(--line);
+    }
+    .g-title { margin: 0; font-size: 1.05rem; letter-spacing: -0.01em; }
+    .g-count { margin-left: auto; flex: none; white-space: nowrap; color: var(--muted); font-family: var(--mono); font-size: 0.8rem; font-weight: 400; }
+    .g-stage {
+      position: relative;
+      display: grid;
+      place-items: center;
+      min-height: 0;
+      overflow: auto;
+      background: var(--bg);
+    }
+    .g-img {
+      display: block;
+      width: 100%;
+      height: auto;
+      max-height: calc(94vh - 230px);
+      object-fit: contain;
+    }
+    .g-nav {
+      position: absolute;
+      top: 50%;
+      display: grid;
+      place-items: center;
+      width: 46px;
+      height: 46px;
+      padding: 0;
+      border: 1px solid var(--line-strong);
+      border-radius: 50%;
+      background: var(--paper);
+      color: var(--ink);
+      box-shadow: 0 8px 24px -8px rgba(0, 0, 0, 0.45);
+      cursor: pointer;
+      translate: 0 -50%;
+      transition: border-color 0.15s, scale 0.15s;
+    }
+    .g-nav:hover { border-color: var(--accent); scale: 1.06; }
+    .g-nav.prev { left: 14px; }
+    .g-nav.next { right: 14px; }
+    .g-nav[hidden], .g-thumbs[hidden] { display: none; }
+    .g-nav svg {
+      width: 20px;
+      height: 20px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2.2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .g-foot { display: grid; gap: 12px; padding: 14px 24px 18px; border-top: 1px solid var(--line); }
+    .g-caption { margin: 0; color: var(--ink-2); font-size: 0.95rem; }
+    .g-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 16px; }
+    .g-thumbs { display: flex; flex-wrap: wrap; gap: 10px; margin: 0; padding: 0; list-style: none; }
+    .g-thumb {
+      display: block;
+      padding: 0;
+      overflow: hidden;
+      border: 2px solid var(--line);
+      border-radius: 10px;
+      background: none;
+      opacity: 0.7;
+      cursor: pointer;
+      transition: opacity 0.15s, border-color 0.15s;
+    }
+    .g-thumb:hover { opacity: 1; }
+    .g-thumb[aria-current="true"] { border-color: var(--accent); opacity: 1; }
+    .g-thumb img { display: block; width: 120px; height: auto; aspect-ratio: 2.8 / 1; object-fit: cover; }
+    .g-full {
+      color: var(--accent-strong);
+      font-size: 0.9rem;
+      font-weight: 700;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
     /* ---------- Responsive ---------- */
     @media (max-width: 960px) {
       .hero-grid,
@@ -995,6 +1179,14 @@
       .hero { padding-top: 52px; }
       .grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .featured { grid-column: span 2; }
+      .projects-grid { grid-auto-flow: dense; }
+      .pg-col { display: contents; }
+      .p-cunf { order: 1; }
+      .p-flood { order: 2; }
+      .p-multi { order: 3; }
+      .p-road { order: 4; }
+      .p-agro { order: 5; }
+      .wide { grid-column: span 2; }
       .mini-grid { grid-template-columns: 1fr; }
       .steps { grid-template-columns: 1fr; gap: 0; }
       .step { padding: 0 0 26px 40px; }
@@ -1029,7 +1221,19 @@
       .container { width: calc(100% - 32px); }
       .section { padding: 68px 0; }
       .grid-3 { grid-template-columns: 1fr; }
-      .featured { grid-column: auto; }
+      .featured, .wide { grid-column: auto; }
+      .wide { grid-template-columns: 1fr; }
+      .card-media { width: calc(100% + 44px); margin: -22px -22px 20px; }
+      .gallery { width: 100vw; max-height: 100vh; border-radius: 0; }
+      .g-head { padding-left: 18px; }
+      .g-foot { padding: 12px 18px 16px; }
+      .g-img { max-height: calc(100vh - 210px); }
+      .g-head { gap: 10px; }
+      .g-thumbs { gap: 8px; }
+      .g-thumb img { width: 72px; }
+      .g-nav { width: 38px; height: 38px; }
+      .g-nav.prev { left: 8px; }
+      .g-nav.next { right: 8px; }
       .stats { grid-template-columns: 1fr; }
       .stats li { border-left: 0; border-top: 1px solid var(--line); padding: 18px 22px; }
       .stats li:first-child { border-top: 0; }
@@ -1413,73 +1617,95 @@
           <p>Work across telecom networks, flood risk, municipalities and enterprise GIS platforms.</p>
         </div>
 
-        <div class="grid-3">
-          <article class="card featured reveal">
-            <span class="card-tag">Utility Network · Telco GIS</span>
-            <h3>Fiber network pilot on ArcGIS Utility Network</h3>
-            <p>Data migration workflows that move a legacy fiber network inventory into Esri’s Communications Utility Network Foundation. Cables, fiber strands, ducts and equipment are modeled with physical containment and fiber-to-port connectivity — and every migrated asset stays traceable to its source record.</p>
-            <ul class="checks">
-              <li>Repeatable ETL with traceability from source records to migrated assets</li>
-              <li>Python QA tools that catch data, geometry and association errors</li>
-              <li>Validated with topology checks and port-to-port fiber traces in ArcGIS Pro</li>
-            </ul>
-            <ul class="chips">
-              <li class="chip">ArcGIS Pro</li>
-              <li class="chip">CUNF</li>
-              <li class="chip">Python</li>
-              <li class="chip">ETL</li>
-            </ul>
-            <span class="card-meta">T-Mobile Czech Republic · 2025 – present</span>
-          </article>
+        <div class="grid-3 projects-grid">
+          <div class="pg-col pg-main">
+            <article class="card featured reveal p-cunf">
+              <span class="card-tag">Utility Network · Telco GIS</span>
+              <h3>Fiber network pilot on ArcGIS Utility Network</h3>
+              <p>Data migration workflows that move a legacy fiber network inventory into Esri’s Communications Utility Network Foundation. Cables, fiber strands, ducts and equipment are modeled with physical containment and fiber-to-port connectivity — and every migrated asset stays traceable to its source record.</p>
+              <ul class="checks">
+                <li>Repeatable ETL with traceability from source records to migrated assets</li>
+                <li>Python QA tools that catch data, geometry and association errors</li>
+                <li>Validated with topology checks and port-to-port fiber traces in ArcGIS Pro</li>
+              </ul>
+              <ul class="chips">
+                <li class="chip">ArcGIS Pro</li>
+                <li class="chip">CUNF</li>
+                <li class="chip">Python</li>
+                <li class="chip">ETL</li>
+              </ul>
+              <span class="card-meta">T-Mobile Czech Republic · 2025 – present</span>
+            </article>
 
-          <article class="card reveal">
-            <span class="card-tag">Flood risk · Spatial planning</span>
-            <h3>Flood hazard &amp; risk maps (MPO / MPR) for SVP</h3>
-            <p>Responsible for the flood hazard and flood risk maps of Slovak watercourses for the state water management enterprise SVP. Prepared under EU Directive 2007/60/EC, they guide flood risk management and spatial planning — including construction in flood-prone areas.</p>
-            <ul class="chips">
-              <li class="chip">EU Floods Directive</li>
-              <li class="chip">ArcGIS</li>
-            </ul>
-            <a class="card-link" href="https://www.svp.sk/povodne/mpo-a-mpr-sr/" target="_blank" rel="noopener noreferrer">Public maps on svp.sk ↗</a>
-            <span class="card-meta">Client: SVP · via STENGL a.s. · 2022 – present</span>
-          </article>
+            <article class="card featured reveal p-multi">
+              <button class="card-media" type="button" data-open-gallery="analytics-platform" aria-label="Open screenshot gallery: Multi-user GIS analytics platform">
+                <img src="img/analytics-platform-my-analyses-1000.webp" width="1000" height="356" loading="lazy" decoding="async" alt="Screenshot of the analytics web app: a map with a user-drawn area of interest, headline area figures and a time-series chart in the side panel.">
+                <span class="media-badge" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="M21 16l-5-5-8 8"/></svg>2 screenshots</span>
+              </button>
+              <span class="card-tag">ArcGIS Enterprise · GP services · Python</span>
+              <h3>Multi-user GIS analytics platform</h3>
+              <p>Extending an ArcGIS Enterprise analytics platform to multiple users: a Python toolbox published as private asynchronous GP services, per-user identity, owner-scoped results and saved areas of interest, and spatial statistics over historical polygon data. Backed by preflight checks, guarded migrations and automated tests.</p>
+              <ul class="chips">
+                <li class="chip">ArcPy</li>
+                <li class="chip">ArcGIS Server</li>
+                <li class="chip">SDE / PostgreSQL</li>
+              </ul>
+              <button class="card-link" type="button" data-open-gallery="analytics-platform">View screenshots (2) →</button>
+              <span class="card-meta">Ongoing · map application development</span>
+            </article>
 
-          <article class="card reveal">
-            <span class="card-tag">Mobile mapping · Municipal GIS</span>
-            <h3>Road passport &amp; Digital Passport for municipalities</h3>
-            <p>Mobile mapping for T-MAPY’s passport products — the road passport (Pasport komunikácií), a web app for recording and managing roads and related elements, and the Digital Passport portal for municipal assets. Field data is processed, loaded into PostGIS and published via GeoServer.</p>
-            <ul class="chips">
-              <li class="chip">Mobile mapping</li>
-              <li class="chip">PostGIS</li>
-              <li class="chip">GeoServer</li>
-            </ul>
-            <a class="card-link" href="https://www.tmapy.sk/komunikacie" target="_blank" rel="noopener noreferrer">Pasport komunikácií on tmapy.sk ↗</a>
-            <span class="card-meta">T-MAPY · 2018 – 2023</span>
-          </article>
+            <article class="card wide reveal p-agro">
+              <div class="card-body">
+                <span class="card-tag">Leaflet · Flask · PostGIS</span>
+                <h3>AgroData — personal WebGIS platform</h3>
+                <p>A WebGIS platform for mapping, visualization, analysis and management of geospatial data — interactive mapping, photo geotagging, drawing tools and spatial data management.</p>
+              </div>
+              <div class="card-aside">
+                <ul class="chips">
+                  <li class="chip">Leaflet</li>
+                  <li class="chip">Flask</li>
+                  <li class="chip">PostGIS</li>
+                </ul>
+                <span class="card-meta">Personal project</span>
+              </div>
+            </article>
+          </div>
+          <div class="pg-col pg-side">
+            <article class="card reveal p-flood">
+              <button class="card-media" type="button" data-open-gallery="flood-maps" aria-label="Open screenshot: Flood hazard &amp; risk maps (MPO / MPR) for SVP">
+                <img src="img/flood-maps-workflow-1000.webp" width="1000" height="402" loading="lazy" decoding="async" alt="Screenshot of ArcGIS Pro: a flood hazard map sheet layout with a river and colour-coded flood categories, next to a Python notebook with raster calculations.">
+                <span class="media-badge" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="M21 16l-5-5-8 8"/></svg>1 screenshot</span>
+              </button>
+              <span class="card-tag">Flood risk · Spatial planning</span>
+              <h3>Flood hazard &amp; risk maps (MPO / MPR) for SVP</h3>
+              <p>Responsible for the flood hazard and flood risk maps of Slovak watercourses for the state water management enterprise SVP. Prepared under EU Directive 2007/60/EC, they guide flood risk management and spatial planning — including construction in flood-prone areas.</p>
+              <ul class="chips">
+                <li class="chip">EU Floods Directive</li>
+                <li class="chip">ArcGIS</li>
+              </ul>
+              <button class="card-link" type="button" data-open-gallery="flood-maps">View screenshot →</button>
+              <a class="card-link" href="https://www.svp.sk/povodne/mpo-a-mpr-sr/" target="_blank" rel="noopener noreferrer">Public maps on svp.sk ↗</a>
+              <span class="card-meta">Client: SVP · via STENGL a.s. · 2022 – present</span>
+            </article>
 
-          <article class="card reveal">
-            <span class="card-tag">ArcGIS Enterprise · GP services · Python</span>
-            <h3>Multi-user GIS analytics platform</h3>
-            <p>Extending an ArcGIS Enterprise analytics platform to multiple users: a Python toolbox published as private asynchronous GP services, per-user identity, owner-scoped results and saved areas of interest, and spatial statistics over historical polygon data. Backed by preflight checks, guarded migrations and automated tests.</p>
-            <ul class="chips">
-              <li class="chip">ArcPy</li>
-              <li class="chip">ArcGIS Server</li>
-              <li class="chip">SDE / PostgreSQL</li>
-            </ul>
-            <span class="card-meta">Ongoing · map application development</span>
-          </article>
-
-          <article class="card reveal">
-            <span class="card-tag">Leaflet · Flask · PostGIS</span>
-            <h3>AgroData — personal WebGIS platform</h3>
-            <p>A WebGIS platform for mapping, visualization, analysis and management of geospatial data — interactive mapping, photo geotagging, drawing tools and spatial data management.</p>
-            <ul class="chips">
-              <li class="chip">Leaflet</li>
-              <li class="chip">Flask</li>
-              <li class="chip">PostGIS</li>
-            </ul>
-            <span class="card-meta">Personal project</span>
-          </article>
+            <article class="card reveal p-road">
+              <button class="card-media" type="button" data-open-gallery="passport" aria-label="Open screenshot gallery: Road passport &amp; Digital Passport for municipalities">
+                <img src="img/passport-roads-1000.webp" width="1000" height="356" loading="lazy" decoding="async" alt="Screenshot of the road passport web app: a street map with traffic signs and parking, and the attributes of a selected road section in the side panel.">
+                <span class="media-badge" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="M21 16l-5-5-8 8"/></svg>4 screenshots</span>
+              </button>
+              <span class="card-tag">Mobile mapping · Municipal GIS</span>
+              <h3>Road passport &amp; Digital Passport for municipalities</h3>
+              <p>Mobile mapping for T-MAPY’s passport products — the road passport (Pasport komunikácií), a web app for recording and managing roads and related elements, and the Digital Passport portal for municipal assets. Field data is processed, loaded into PostGIS and published via GeoServer.</p>
+              <ul class="chips">
+                <li class="chip">Mobile mapping</li>
+                <li class="chip">PostGIS</li>
+                <li class="chip">GeoServer</li>
+              </ul>
+              <button class="card-link" type="button" data-open-gallery="passport">View screenshots (4) →</button>
+              <a class="card-link" href="https://www.tmapy.sk/komunikacie" target="_blank" rel="noopener noreferrer">Pasport komunikácií on tmapy.sk ↗</a>
+              <span class="card-meta">T-MAPY · 2018 – 2023</span>
+            </article>
+          </div>
         </div>
 
         <article class="case reveal">
@@ -1634,6 +1860,72 @@
     </div>
   </footer>
 
+  <!-- Project galleries: one <dialog>, image data lives in <template data-gallery="id"> blocks.
+       To add a gallery to another project: add a <template> below, put
+       data-open-gallery="id" on a button inside the project card. -->
+  <dialog id="gallery" class="gallery" aria-labelledby="g-title">
+    <div class="g-head">
+      <h2 class="g-title" id="g-title"></h2>
+      <span class="g-count" aria-live="polite"></span>
+      <button class="icon-btn g-close" type="button" aria-label="Close gallery">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <div class="g-stage">
+      <button class="g-nav prev" type="button" aria-label="Previous image">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+      </button>
+      <img class="g-img" alt="" />
+      <button class="g-nav next" type="button" aria-label="Next image">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+      </button>
+    </div>
+    <div class="g-foot">
+      <p class="g-caption"></p>
+      <div class="g-bar">
+        <ul class="g-thumbs"></ul>
+        <a class="g-full" target="_blank" rel="noopener noreferrer">Open full size ↗</a>
+      </div>
+    </div>
+  </dialog>
+
+  <template data-gallery="analytics-platform" data-title="Multi-user GIS analytics platform">
+    <figure data-thumb="img/analytics-platform-my-analyses-1000.webp">
+      <img src="img/analytics-platform-my-analyses-1800.webp" width="1800" height="640" alt="Screenshot of the analytics web app, My analyses view: a map with a user-drawn area of interest, headline area figures and a time-series chart in the side panel.">
+      <figcaption>My analyses — a user-drawn area of interest with headline figures, a time series over the selected period and CSV / PDF export. Interface in Slovak.</figcaption>
+    </figure>
+    <figure data-thumb="img/analytics-platform-current-state-1000.webp">
+      <img src="img/analytics-platform-current-state-1800.webp" width="1800" height="640" alt="Screenshot of the analytics web app, Current state view: an overview map with headline area figures and change indicators in the side panel.">
+      <figcaption>Current state — an overview map with headline area figures, changes over the last day, week, month, half-year and year, and monthly charts. Interface in Slovak.</figcaption>
+    </figure>
+  </template>
+
+  <template data-gallery="flood-maps" data-title="Flood hazard &amp; risk maps (MPO / MPR)">
+    <figure data-thumb="img/flood-maps-workflow-1000.webp">
+      <img src="img/flood-maps-workflow-1800.webp" width="1800" height="723" alt="Screenshot of ArcGIS Pro: a flood hazard map sheet layout with a river, colour-coded flood categories, a legend and an index of map sheets, next to a Python notebook with raster calculations.">
+      <figcaption>Flood map production in ArcGIS Pro — a flood hazard map sheet layout, and a Python notebook with ArcPy raster calculations for the 10-, 100- and 1000-year flood scenarios. Map labels in Slovak.</figcaption>
+    </figure>
+  </template>
+
+  <template data-gallery="passport" data-title="Road passport &amp; Digital Passport">
+    <figure data-thumb="img/passport-roads-1000.webp">
+      <img src="img/passport-roads-1800.webp" width="1800" height="641" alt="Screenshot of the road passport web app: a street map with traffic signs, parking and road sections, and the attributes of a selected section (surface, condition, road class) in the side panel.">
+      <figcaption>Road passport — the road network with traffic signs and parking, and the attributes of a selected road section: surface, condition, road class and street. Interface in Slovak.</figcaption>
+    </figure>
+    <figure data-thumb="img/passport-billboards-1000.webp">
+      <img src="img/passport-billboards-1800.webp" width="1800" height="643" alt="Screenshot of a passport web app for advertising structures: an aerial orthophoto of a road junction with a selected billboard, its photo and its attributes in the side panel.">
+      <figcaption>Advertising structures passport — a selected billboard on an aerial orthophoto, with its photo and attributes such as type, dimensions and lighting. Interface in Slovak.</figcaption>
+    </figure>
+    <figure data-thumb="img/passport-street-imagery-1000.webp">
+      <img src="img/passport-street-imagery-1800.webp" width="1800" height="648" alt="Street-level imagery from mobile mapping: a view along a residential street with a mini-map in the corner showing the position of the viewpoint.">
+      <figcaption>Street-level imagery from mobile mapping — a view along a street, with a mini-map showing where the image was captured.</figcaption>
+    </figure>
+    <figure data-thumb="img/passport-parcels-1000.webp">
+      <img src="img/passport-parcels-1800.webp" width="1800" height="645" alt="Screenshot of the general map of a municipal portal: a cadastral parcel highlighted over an orthophoto, with its area, land use and ownership details in the side panel.">
+      <figcaption>General map — a cadastral parcel over an orthophoto and the cadastral map, with its area, land use and ownership details. Interface in Slovak.</figcaption>
+    </figure>
+  </template>
+
   <script>
     (function () {
       var root = document.documentElement;
@@ -1711,6 +2003,112 @@
         Object.keys(byId).forEach(function (id) {
           var s = document.getElementById(id);
           if (s) so.observe(s);
+        });
+      }
+
+      /* Project galleries (native <dialog>: Esc, focus trap and backdrop come for free) */
+      var dlg = document.getElementById('gallery');
+      function galleryData(id) {
+        var tpl = document.querySelector('template[data-gallery="' + id + '"]');
+        if (!tpl) return null;
+        return {
+          title: tpl.getAttribute('data-title') || '',
+          items: [].slice.call(tpl.content.querySelectorAll('figure')).map(function (f) {
+            var img = f.querySelector('img'), cap = f.querySelector('figcaption');
+            return {
+              src: img.getAttribute('src'),
+              alt: img.getAttribute('alt') || '',
+              w: img.getAttribute('width'),
+              h: img.getAttribute('height'),
+              thumb: f.getAttribute('data-thumb') || img.getAttribute('src'),
+              caption: cap ? cap.textContent.trim() : ''
+            };
+          })
+        };
+      }
+
+      if (dlg && typeof dlg.showModal === 'function') {
+        var gImg = dlg.querySelector('.g-img'), gCap = dlg.querySelector('.g-caption'),
+            gCount = dlg.querySelector('.g-count'), gTitle = dlg.querySelector('.g-title'),
+            gThumbs = dlg.querySelector('.g-thumbs'), gFull = dlg.querySelector('.g-full'),
+            gPrev = dlg.querySelector('.g-nav.prev'), gNext = dlg.querySelector('.g-nav.next'),
+            gStage = dlg.querySelector('.g-stage');
+        var items = [], idx = 0, trigger = null, touchX = null;
+
+        var show = function (i) {
+          idx = (i + items.length) % items.length;
+          var it = items[idx];
+          gImg.src = it.src;
+          gImg.alt = it.alt;
+          if (it.w) gImg.setAttribute('width', it.w);
+          if (it.h) gImg.setAttribute('height', it.h);
+          gCap.textContent = it.caption;
+          gCount.textContent = items.length > 1 ? (idx + 1) + ' / ' + items.length : '';
+          gFull.href = it.src;
+          [].forEach.call(gThumbs.children, function (li, n) {
+            var b = li.firstChild;
+            if (n === idx) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current');
+          });
+          if (items.length > 1) new Image().src = items[(idx + 1) % items.length].src;
+        };
+
+        var openGallery = function (id, from) {
+          var g = galleryData(id);
+          if (!g || !g.items.length) return;
+          items = g.items;
+          trigger = from || null;
+          gTitle.textContent = g.title;
+          var multi = items.length > 1;
+          gPrev.hidden = gNext.hidden = gThumbs.hidden = !multi;
+          gThumbs.innerHTML = '';
+          items.forEach(function (it, n) {
+            var li = document.createElement('li'), b = document.createElement('button'), im = document.createElement('img');
+            b.type = 'button';
+            b.className = 'g-thumb';
+            b.setAttribute('aria-label', 'Show image ' + (n + 1) + ' of ' + items.length);
+            im.src = it.thumb;
+            im.alt = '';
+            b.appendChild(im);
+            b.addEventListener('click', function () { show(n); });
+            li.appendChild(b);
+            gThumbs.appendChild(li);
+          });
+          show(0);
+          root.classList.add('g-open');
+          dlg.showModal();
+        };
+
+        document.addEventListener('click', function (e) {
+          var t = e.target.closest('[data-open-gallery]');
+          if (t) openGallery(t.getAttribute('data-open-gallery'), t);
+        });
+        gPrev.addEventListener('click', function () { show(idx - 1); });
+        gNext.addEventListener('click', function () { show(idx + 1); });
+        dlg.querySelector('.g-close').addEventListener('click', function () { dlg.close(); });
+        dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
+        dlg.addEventListener('keydown', function (e) {
+          if (items.length < 2) return;
+          if (e.key === 'ArrowLeft') { show(idx - 1); e.preventDefault(); }
+          else if (e.key === 'ArrowRight') { show(idx + 1); e.preventDefault(); }
+        });
+        dlg.addEventListener('close', function () {
+          root.classList.remove('g-open');
+          if (trigger && trigger.focus) trigger.focus();
+        });
+        gStage.addEventListener('touchstart', function (e) { touchX = e.changedTouches[0].clientX; }, { passive: true });
+        gStage.addEventListener('touchend', function (e) {
+          if (touchX === null || items.length < 2) return;
+          var dx = e.changedTouches[0].clientX - touchX;
+          touchX = null;
+          if (Math.abs(dx) > 50) show(dx < 0 ? idx + 1 : idx - 1);
+        }, { passive: true });
+      } else {
+        /* Very old browsers without <dialog>: open the first image in a new tab. */
+        document.addEventListener('click', function (e) {
+          var t = e.target.closest('[data-open-gallery]');
+          if (!t) return;
+          var g = galleryData(t.getAttribute('data-open-gallery'));
+          if (g && g.items.length) window.open(g.items[0].src, '_blank', 'noopener');
         });
       }
     })();
