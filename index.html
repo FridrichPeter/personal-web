@@ -1061,6 +1061,12 @@
     .wide .card-aside { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; }
     .wide .chips { margin-top: 0; }
     .wide .card-meta { padding-top: 0; margin-top: 0; }
+    .wide .card-aside .card-media {
+      width: 100%;
+      margin: 0;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+    }
 
     /* Projects: a wide and a narrow column, cards keep their natural height (no stretched empty space) */
     @media (min-width: 961px) {
@@ -1620,6 +1626,10 @@
         <div class="grid-3 projects-grid">
           <div class="pg-col pg-main">
             <article class="card featured reveal p-cunf">
+              <button class="card-media" type="button" data-open-gallery="fiber-network" aria-label="Open screenshot: Fiber network pilot on ArcGIS Utility Network">
+                <img src="img/fiber-network-pilot-1000.webp" width="1000" height="398" loading="lazy" decoding="async" alt="Screenshot of ArcGIS Pro: a fiber network map with cables and communication cabinets, and a pane with a cable schematic showing fibers grouped into ribbons.">
+                <span class="media-badge" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="M21 16l-5-5-8 8"/></svg>1 screenshot</span>
+              </button>
               <span class="card-tag">Utility Network · Telco GIS</span>
               <h3>Fiber network pilot on ArcGIS Utility Network</h3>
               <p>Data migration workflows that move a legacy fiber network inventory into Esri’s Communications Utility Network Foundation. Cables, fiber strands, ducts and equipment are modeled with physical containment and fiber-to-port connectivity — and every migrated asset stays traceable to its source record.</p>
@@ -1634,6 +1644,7 @@
                 <li class="chip">Python</li>
                 <li class="chip">ETL</li>
               </ul>
+              <button class="card-link" type="button" data-open-gallery="fiber-network">View screenshot →</button>
               <span class="card-meta">T-Mobile Czech Republic · 2025 – present</span>
             </article>
 
@@ -1652,22 +1663,6 @@
               </ul>
               <button class="card-link" type="button" data-open-gallery="analytics-platform">View screenshots (2) →</button>
               <span class="card-meta">Ongoing · map application development</span>
-            </article>
-
-            <article class="card wide reveal p-agro">
-              <div class="card-body">
-                <span class="card-tag">Leaflet · Flask · PostGIS</span>
-                <h3>AgroData — personal WebGIS platform</h3>
-                <p>A WebGIS platform for mapping, visualization, analysis and management of geospatial data — interactive mapping, photo geotagging, drawing tools and spatial data management.</p>
-              </div>
-              <div class="card-aside">
-                <ul class="chips">
-                  <li class="chip">Leaflet</li>
-                  <li class="chip">Flask</li>
-                  <li class="chip">PostGIS</li>
-                </ul>
-                <span class="card-meta">Personal project</span>
-              </div>
             </article>
           </div>
           <div class="pg-col pg-side">
@@ -1706,6 +1701,27 @@
               <span class="card-meta">T-MAPY · 2018 – 2023</span>
             </article>
           </div>
+
+          <article class="card wide reveal p-agro">
+            <div class="card-body">
+              <span class="card-tag">Leaflet · Flask · PostGIS</span>
+              <h3>AgroData — personal WebGIS platform</h3>
+              <p>A WebGIS platform for mapping, visualization, analysis and management of geospatial data — interactive mapping, photo geotagging, drawing tools and spatial data management.</p>
+              <button class="card-link" type="button" data-open-gallery="agrodata">View screenshot →</button>
+            </div>
+            <div class="card-aside">
+              <button class="card-media" type="button" data-open-gallery="agrodata" aria-label="Open screenshot: AgroData personal WebGIS platform">
+                <img src="img/agrodata-parcel-view-1000.webp" width="1000" height="354" loading="lazy" decoding="async" alt="Screenshot of the AgroData web app: a satellite map of farmland with a colour-graded raster overlay on one parcel and an information panel with the parcel attributes.">
+                <span class="media-badge" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="M21 16l-5-5-8 8"/></svg>1 screenshot</span>
+              </button>
+              <ul class="chips">
+                <li class="chip">Leaflet</li>
+                <li class="chip">Flask</li>
+                <li class="chip">PostGIS</li>
+              </ul>
+              <span class="card-meta">Personal project</span>
+            </div>
+          </article>
         </div>
 
         <article class="case reveal">
@@ -1897,6 +1913,20 @@
     <figure data-thumb="img/analytics-platform-current-state-1000.webp">
       <img src="img/analytics-platform-current-state-1800.webp" width="1800" height="640" alt="Screenshot of the analytics web app, Current state view: an overview map with headline area figures and change indicators in the side panel.">
       <figcaption>Current state — an overview map with headline area figures, changes over the last day, week, month, half-year and year, and monthly charts. Interface in Slovak.</figcaption>
+    </figure>
+  </template>
+
+  <template data-gallery="fiber-network" data-title="Fiber network pilot on ArcGIS Utility Network">
+    <figure data-thumb="img/fiber-network-pilot-1000.webp">
+      <img src="img/fiber-network-pilot-1800.webp" width="1800" height="717" alt="Screenshot of ArcGIS Pro: a fiber network map with cables and communication cabinets, and a Route Profile pane with a cable schematic showing fibers grouped into ribbons.">
+      <figcaption>Fiber network in ArcGIS Pro on the Communications Utility Network Foundation model — cables and communication cabinets on the map, and a Route Profile pane with a cable schematic that groups fibers into ribbons.</figcaption>
+    </figure>
+  </template>
+
+  <template data-gallery="agrodata" data-title="AgroData — personal WebGIS platform">
+    <figure data-thumb="img/agrodata-parcel-view-1000.webp">
+      <img src="img/agrodata-parcel-view-1800.webp" width="1800" height="638" alt="Screenshot of the AgroData web app: a satellite map of farmland with a colour-graded raster overlay on one parcel and an information panel with the parcel attributes.">
+      <figcaption>AgroData — a satellite basemap with a colour-graded raster overlay on a selected parcel, and an information panel with the parcel attributes. Interface in Slovak.</figcaption>
     </figure>
   </template>
 
