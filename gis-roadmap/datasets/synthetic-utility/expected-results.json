@@ -1,0 +1,87 @@
+{
+  "name": "synthetic-utility expected results",
+  "synthetic": true,
+  "dataset": "synthetic-utility",
+  "description": "Reference trace and QA results for the toy duct/cable/device inventory. A simplified teaching model, not the Esri Utility Network data model.",
+  "structure": {
+    "devices": 24,
+    "ducts": 26,
+    "cables": 30,
+    "containmentRows": 36
+  },
+  "referenceNetwork": {
+    "root": "CO-01",
+    "ducts": "D001-D025",
+    "cables": "C001-C029",
+    "note": "Devices form a tree rooted at CO-01 (23 hops). D024 and D025 are spare second ducts beside trunk ducts D001 and D002 (same end devices)."
+  },
+  "trace": {
+    "start": "CAB-01",
+    "direction": "downstream (away from CO-01 along ducts), start device excluded",
+    "downstreamDevices": [
+      "CL-01",
+      "CL-02",
+      "TERM-01",
+      "TERM-02",
+      "TERM-03",
+      "TERM-04",
+      "TERM-05",
+      "TERM-06"
+    ],
+    "downstreamCount": 8,
+    "downstreamCountByType": {
+      "cabinet": 0,
+      "closure": 2,
+      "terminal": 6
+    }
+  },
+  "deviceCountsByType": {
+    "validReference": {
+      "central-office": 1,
+      "cabinet": 3,
+      "closure": 6,
+      "terminal": 14
+    },
+    "asStoredInFile": {
+      "central-office": 1,
+      "cabinet": 3,
+      "closure": 6,
+      "terminal": 13,
+      "(blank)": 1
+    }
+  },
+  "defects": [
+    {
+      "id": "UTL-01",
+      "type": "disconnected_duct",
+      "ductIds": [
+        "D026"
+      ],
+      "description": "Touches no device; blank from_device and to_device; unreachable from CO-01."
+    },
+    {
+      "id": "UTL-02",
+      "type": "invalid_containment",
+      "cableIds": [
+        "C030"
+      ],
+      "ductIds": [
+        "D019"
+      ],
+      "description": "C030 runs CL-02 to TERM-05 but is placed in D019, which joins CL-04 and TERM-10."
+    },
+    {
+      "id": "UTL-03",
+      "type": "missing_device_type",
+      "deviceIds": [
+        "TERM-09"
+      ],
+      "description": "device_type is blank; the ID prefix indicates a terminal."
+    }
+  ],
+  "defectCount": {
+    "disconnectedDucts": 1,
+    "invalidContainments": 1,
+    "devicesWithMissingType": 1
+  }
+}

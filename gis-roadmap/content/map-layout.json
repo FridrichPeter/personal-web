@@ -1,0 +1,914 @@
+{
+  "version": 1,
+  "viewBox": [
+    0,
+    0,
+    1900,
+    1300
+  ],
+  "nodes": [
+    {
+      "stationId": "F01",
+      "x": 350,
+      "y": 1190,
+      "labelPosition": "top",
+      "labelPriority": 1
+    },
+    {
+      "stationId": "F02",
+      "x": 230,
+      "y": 1190,
+      "labelPosition": "bottom",
+      "labelPriority": 2
+    },
+    {
+      "stationId": "F03",
+      "x": 110,
+      "y": 1070,
+      "labelPosition": "right",
+      "labelPriority": 2
+    },
+    {
+      "stationId": "F04",
+      "x": 110,
+      "y": 950,
+      "labelPosition": "right",
+      "labelPriority": 2
+    },
+    {
+      "stationId": "F05",
+      "x": 110,
+      "y": 830,
+      "labelPosition": "left",
+      "labelPriority": 2
+    },
+    {
+      "stationId": "F06",
+      "x": 110,
+      "y": 710,
+      "labelPosition": "top",
+      "labelPriority": 2
+    },
+    {
+      "stationId": "F07",
+      "x": 230,
+      "y": 710,
+      "labelPosition": "top",
+      "labelPriority": 1
+    },
+    {
+      "stationId": "F08",
+      "x": 290,
+      "y": 830,
+      "labelPosition": "left",
+      "labelPriority": 1
+    },
+    {
+      "stationId": "A01",
+      "x": 230,
+      "y": 590,
+      "labelPosition": "top",
+      "labelPriority": 2
+    },
+    {
+      "stationId": "A02",
+      "x": 770,
+      "y": 710,
+      "labelPosition": "right",
+      "labelPriority": 2
+    },
+    {
+      "stationId": "A03",
+      "x": 1070,
+      "y": 830,
+      "labelPosition": "bottom",
+      "labelPriority": 1
+    },
+    {
+      "stationId": "A04",
+      "x": 1250,
+      "y": 650,
+      "labelPosition": "right",
+      "labelPriority": 1
+    },
+    {
+      "stationId": "A05",
+      "x": 1370,
+      "y": 530,
+      "labelPosition": "right",
+      "labelPriority": 2
+    },
+    {
+      "stationId": "A06",
+      "x": 1490,
+      "y": 410,
+      "labelPosition": "right",
+      "labelPriority": 2
+    },
+    {
+      "stationId": "A07",
+      "x": 1610,
+      "y": 290,
+      "labelPosition": "top",
+      "labelPriority": 1
+    },
+    {
+      "stationId": "D01",
+      "x": 410,
+      "y": 710,
+      "labelPosition": "top",
+      "labelPriority": 2
+    },
+    {
+      "stationId": "D02",
+      "x": 530,
+      "y": 830,
+      "labelPosition": "top",
+      "labelPriority": 1
+    },
+    {
+      "stationId": "D03",
+      "x": 530,
+      "y": 1070,
+      "labelPosition": "bottom",
+      "labelPriority": 2
+    },
+    {
+      "stationId": "D04",
+      "x": 650,
+      "y": 1070,
+      "labelPosition": "bottom",
+      "labelPriority": 3
+    },
+    {
+      "stationId": "D05",
+      "x": 650,
+      "y": 950,
+      "labelPosition": "right",
+      "labelPriority": 1
+    },
+    {
+      "stationId": "D06",
+      "x": 650,
+      "y": 470,
+      "labelPosition": "right",
+      "labelPriority": 2
+    },
+    {
+      "stationId": "D07",
+      "x": 650,
+      "y": 350,
+      "labelPosition": "right",
+      "labelPriority": 2
+    },
+    {
+      "stationId": "D08",
+      "x": 650,
+      "y": 230,
+      "labelPosition": "top",
+      "labelPriority": 2
+    },
+    {
+      "stationId": "D09",
+      "x": 770,
+      "y": 230,
+      "labelPosition": "right",
+      "labelPriority": 1
+    },
+    {
+      "stationId": "D10",
+      "x": 770,
+      "y": 110,
+      "labelPosition": "top",
+      "labelPriority": 2
+    },
+    {
+      "stationId": "D11",
+      "x": 650,
+      "y": 110,
+      "labelPosition": "top",
+      "labelPriority": 1
+    },
+    {
+      "stationId": "E01",
+      "x": 350,
+      "y": 590,
+      "labelPosition": "top",
+      "labelPriority": 1
+    },
+    {
+      "stationId": "E02",
+      "x": 470,
+      "y": 410,
+      "labelPosition": "top",
+      "labelPriority": 2
+    },
+    {
+      "stationId": "E03",
+      "x": 650,
+      "y": 590,
+      "labelPosition": "right",
+      "labelPriority": 1
+    },
+    {
+      "stationId": "E04",
+      "x": 530,
+      "y": 710,
+      "labelPosition": "right",
+      "labelPriority": 2
+    },
+    {
+      "stationId": "E05",
+      "x": 770,
+      "y": 1070,
+      "labelPosition": "right",
+      "labelPriority": 2
+    },
+    {
+      "stationId": "E06",
+      "x": 890,
+      "y": 1190,
+      "labelPosition": "bottom",
+      "labelPriority": 2
+    },
+    {
+      "stationId": "E07",
+      "x": 1070,
+      "y": 1190,
+      "labelPosition": "top",
+      "labelPriority": 2
+    },
+    {
+      "stationId": "E08",
+      "x": 1250,
+      "y": 1190,
+      "labelPosition": "top",
+      "labelPriority": 2
+    },
+    {
+      "stationId": "E09",
+      "x": 1370,
+      "y": 1190,
+      "labelPosition": "bottom",
+      "labelPriority": 3
+    },
+    {
+      "stationId": "E10",
+      "x": 1550,
+      "y": 1190,
+      "labelPosition": "top",
+      "labelPriority": 1
+    },
+    {
+      "stationId": "U01",
+      "x": 770,
+      "y": 470,
+      "labelPosition": "right",
+      "labelPriority": 2
+    },
+    {
+      "stationId": "U02",
+      "x": 770,
+      "y": 350,
+      "labelPosition": "right",
+      "labelPriority": 2
+    },
+    {
+      "stationId": "U03",
+      "x": 890,
+      "y": 110,
+      "labelPosition": "top",
+      "labelPriority": 2
+    },
+    {
+      "stationId": "U04",
+      "x": 1010,
+      "y": 110,
+      "labelPosition": "top",
+      "labelPriority": 2
+    },
+    {
+      "stationId": "U05",
+      "x": 1250,
+      "y": 410,
+      "labelPosition": "right",
+      "labelPriority": 2
+    },
+    {
+      "stationId": "U06",
+      "x": 1070,
+      "y": 650,
+      "labelPosition": "bottom",
+      "labelPriority": 2
+    },
+    {
+      "stationId": "U07",
+      "x": 950,
+      "y": 530,
+      "labelPosition": "right",
+      "labelPriority": 3
+    },
+    {
+      "stationId": "U08",
+      "x": 950,
+      "y": 410,
+      "labelPosition": "right",
+      "labelPriority": 2
+    },
+    {
+      "stationId": "U09",
+      "x": 950,
+      "y": 230,
+      "labelPosition": "top",
+      "labelPriority": 1
+    },
+    {
+      "stationId": "R01",
+      "x": 290,
+      "y": 950,
+      "labelPosition": "bottom",
+      "labelPriority": 2
+    },
+    {
+      "stationId": "R02",
+      "x": 410,
+      "y": 950,
+      "labelPosition": "bottom",
+      "labelPriority": 2
+    },
+    {
+      "stationId": "R03",
+      "x": 830,
+      "y": 830,
+      "labelPosition": "bottom",
+      "labelPriority": 1
+    },
+    {
+      "stationId": "R04",
+      "x": 950,
+      "y": 710,
+      "labelPosition": "top",
+      "labelPriority": 2
+    },
+    {
+      "stationId": "R05",
+      "x": 1190,
+      "y": 950,
+      "labelPosition": "right",
+      "labelPriority": 2
+    },
+    {
+      "stationId": "R06",
+      "x": 1310,
+      "y": 1070,
+      "labelPosition": "bottom",
+      "labelPriority": 3
+    },
+    {
+      "stationId": "R07",
+      "x": 1490,
+      "y": 1070,
+      "labelPosition": "top",
+      "labelPriority": 2
+    },
+    {
+      "stationId": "R08",
+      "x": 1610,
+      "y": 1070,
+      "labelPosition": "top",
+      "labelPriority": 1
+    },
+    {
+      "stationId": "AI01",
+      "x": 1190,
+      "y": 830,
+      "labelPosition": "top",
+      "labelPriority": 2
+    },
+    {
+      "stationId": "AI02",
+      "x": 1310,
+      "y": 830,
+      "labelPosition": "top",
+      "labelPriority": 2
+    },
+    {
+      "stationId": "AI03",
+      "x": 1430,
+      "y": 830,
+      "labelPosition": "top",
+      "labelPriority": 2
+    },
+    {
+      "stationId": "AI04",
+      "x": 1550,
+      "y": 830,
+      "labelPosition": "top",
+      "labelPriority": 3
+    },
+    {
+      "stationId": "AI05",
+      "x": 1670,
+      "y": 830,
+      "labelPosition": "bottom",
+      "labelPriority": 3
+    },
+    {
+      "stationId": "AI06",
+      "x": 1790,
+      "y": 710,
+      "labelPosition": "right",
+      "labelPriority": 3
+    },
+    {
+      "stationId": "AI07",
+      "x": 1790,
+      "y": 530,
+      "labelPosition": "right",
+      "labelPriority": 3
+    },
+    {
+      "stationId": "AI08",
+      "x": 1790,
+      "y": 350,
+      "labelPosition": "top",
+      "labelPriority": 1
+    }
+  ],
+  "tracks": [
+    {
+      "lineId": "M0",
+      "segments": [
+        {
+          "from": "F01",
+          "to": "F02",
+          "path": "M350 1190L230 1190"
+        },
+        {
+          "from": "F02",
+          "to": "F03",
+          "path": "M230 1190L110 1070"
+        },
+        {
+          "from": "F03",
+          "to": "F04",
+          "path": "M110 1070L110 950"
+        },
+        {
+          "from": "F04",
+          "to": "F05",
+          "path": "M110 950L110 830"
+        },
+        {
+          "from": "F05",
+          "to": "F06",
+          "path": "M110 830L110 710"
+        },
+        {
+          "from": "F06",
+          "to": "F07",
+          "path": "M110 710L230 710"
+        },
+        {
+          "from": "F07",
+          "to": "F08",
+          "path": "M237.4 702.6L289.2 754.3Q300.5 765.7 300.5 781.7L300.5 830"
+        }
+      ]
+    },
+    {
+      "lineId": "M1",
+      "segments": [
+        {
+          "from": "F08",
+          "to": "F07",
+          "path": "M293.5 830L293.5 784.6Q293.5 768.6 282.2 757.2L232.5 707.5"
+        },
+        {
+          "from": "F07",
+          "to": "A01",
+          "path": "M230 710L230 590"
+        },
+        {
+          "from": "A01",
+          "to": "E01",
+          "path": "M230 590L350 590"
+        },
+        {
+          "from": "E01",
+          "to": "E03",
+          "path": "M350 586.5L650 586.5"
+        },
+        {
+          "from": "E03",
+          "to": "A02",
+          "path": "M650 590L770 710"
+        },
+        {
+          "from": "A02",
+          "to": "R03",
+          "path": "M770 710L770 754Q770 770 781.3 781.3L830 830"
+        },
+        {
+          "from": "R03",
+          "to": "A03",
+          "path": "M830 833.5L1070 833.5"
+        },
+        {
+          "from": "A03",
+          "to": "A04",
+          "path": "M1070 830L1250 650"
+        },
+        {
+          "from": "A04",
+          "to": "A05",
+          "path": "M1250 650L1370 530"
+        },
+        {
+          "from": "A05",
+          "to": "A06",
+          "path": "M1370 530L1490 410"
+        },
+        {
+          "from": "A06",
+          "to": "A07",
+          "path": "M1490 410L1610 290"
+        }
+      ]
+    },
+    {
+      "lineId": "M2",
+      "segments": [
+        {
+          "from": "F08",
+          "to": "F07",
+          "path": "M286.5 830L286.5 787.4Q286.5 771.4 275.2 760.1L227.5 712.5"
+        },
+        {
+          "from": "F07",
+          "to": "D01",
+          "path": "M230 710L410 710"
+        },
+        {
+          "from": "D01",
+          "to": "D02",
+          "path": "M410 710L530 830"
+        },
+        {
+          "from": "D02",
+          "to": "D03",
+          "path": "M530 830L530 1070"
+        },
+        {
+          "from": "D03",
+          "to": "D04",
+          "path": "M530 1070L650 1070"
+        },
+        {
+          "from": "D04",
+          "to": "D05",
+          "path": "M650 1070L650 950"
+        },
+        {
+          "from": "D05",
+          "to": "E03",
+          "path": "M650 950L650 590"
+        },
+        {
+          "from": "E03",
+          "to": "D06",
+          "path": "M650 590L650 470"
+        },
+        {
+          "from": "D06",
+          "to": "D07",
+          "path": "M650 470L650 350"
+        },
+        {
+          "from": "D07",
+          "to": "D08",
+          "path": "M650 350L650 230"
+        },
+        {
+          "from": "D08",
+          "to": "D09",
+          "path": "M650 230L770 230"
+        },
+        {
+          "from": "D09",
+          "to": "D10",
+          "path": "M770 230L770 110"
+        },
+        {
+          "from": "D10",
+          "to": "D11",
+          "path": "M770 110L650 110"
+        }
+      ]
+    },
+    {
+      "lineId": "M3",
+      "segments": [
+        {
+          "from": "F08",
+          "to": "F07",
+          "path": "M279.5 830L279.5 790.3Q279.5 774.3 268.2 763L222.6 717.4"
+        },
+        {
+          "from": "F07",
+          "to": "E01",
+          "path": "M230 710L350 590"
+        },
+        {
+          "from": "E01",
+          "to": "E02",
+          "path": "M350 590L458.7 481.3Q470 470 470 454L470 410"
+        },
+        {
+          "from": "E02",
+          "to": "E03",
+          "path": "M470 410L650 590"
+        },
+        {
+          "from": "E03",
+          "to": "E04",
+          "path": "M650 590L530 710"
+        },
+        {
+          "from": "E04",
+          "to": "D02",
+          "path": "M530 710L530 830"
+        },
+        {
+          "from": "D02",
+          "to": "D05",
+          "path": "M532.5 827.5L652.5 947.5"
+        },
+        {
+          "from": "D05",
+          "to": "E05",
+          "path": "M650 950L770 1070"
+        },
+        {
+          "from": "E05",
+          "to": "E06",
+          "path": "M770 1070L890 1190"
+        },
+        {
+          "from": "E06",
+          "to": "E07",
+          "path": "M890 1190L1070 1190"
+        },
+        {
+          "from": "E07",
+          "to": "E08",
+          "path": "M1070 1190L1250 1190"
+        },
+        {
+          "from": "E08",
+          "to": "E09",
+          "path": "M1250 1190L1370 1190"
+        },
+        {
+          "from": "E09",
+          "to": "E10",
+          "path": "M1370 1190L1550 1190"
+        }
+      ]
+    },
+    {
+      "lineId": "M4",
+      "segments": [
+        {
+          "from": "F08",
+          "to": "E01",
+          "path": "M290 830L290 666Q290 650 301.3 638.7L350 590"
+        },
+        {
+          "from": "E01",
+          "to": "E03",
+          "path": "M350 593.5L650 593.5"
+        },
+        {
+          "from": "E03",
+          "to": "U01",
+          "path": "M650 590L770 470"
+        },
+        {
+          "from": "U01",
+          "to": "U02",
+          "path": "M770 470L770 350"
+        },
+        {
+          "from": "U02",
+          "to": "D09",
+          "path": "M770 350L770 230"
+        },
+        {
+          "from": "D09",
+          "to": "U03",
+          "path": "M770 230L890 110"
+        },
+        {
+          "from": "U03",
+          "to": "U04",
+          "path": "M890 110L1010 110"
+        },
+        {
+          "from": "U04",
+          "to": "U05",
+          "path": "M1010 110L1238.7 338.7Q1250 350 1250 366L1250 410"
+        },
+        {
+          "from": "U05",
+          "to": "A04",
+          "path": "M1250 410L1250 650"
+        },
+        {
+          "from": "A04",
+          "to": "U06",
+          "path": "M1250 650L1070 650"
+        },
+        {
+          "from": "U06",
+          "to": "U07",
+          "path": "M1070 650L950 530"
+        },
+        {
+          "from": "U07",
+          "to": "U08",
+          "path": "M950 530L950 410"
+        },
+        {
+          "from": "U08",
+          "to": "U09",
+          "path": "M950 410L950 230"
+        }
+      ]
+    },
+    {
+      "lineId": "M5",
+      "segments": [
+        {
+          "from": "F08",
+          "to": "R01",
+          "path": "M290 830L290 950"
+        },
+        {
+          "from": "R01",
+          "to": "R02",
+          "path": "M290 950L410 950"
+        },
+        {
+          "from": "R02",
+          "to": "D02",
+          "path": "M410 950L530 830"
+        },
+        {
+          "from": "D02",
+          "to": "R03",
+          "path": "M530 830L830 830"
+        },
+        {
+          "from": "R03",
+          "to": "R04",
+          "path": "M830 830L950 710"
+        },
+        {
+          "from": "R04",
+          "to": "A03",
+          "path": "M950 710L1070 830"
+        },
+        {
+          "from": "A03",
+          "to": "R05",
+          "path": "M1070 830L1190 950"
+        },
+        {
+          "from": "R05",
+          "to": "R06",
+          "path": "M1190 950L1310 1070"
+        },
+        {
+          "from": "R06",
+          "to": "R07",
+          "path": "M1310 1070L1490 1070"
+        },
+        {
+          "from": "R07",
+          "to": "R08",
+          "path": "M1490 1070L1610 1070"
+        }
+      ]
+    },
+    {
+      "lineId": "M6",
+      "segments": [
+        {
+          "from": "F08",
+          "to": "D02",
+          "path": "M290 830L530 830"
+        },
+        {
+          "from": "D02",
+          "to": "D05",
+          "path": "M527.5 832.5L647.5 952.5"
+        },
+        {
+          "from": "D05",
+          "to": "R03",
+          "path": "M650 950L758.7 841.3Q770 830 786 830L830 830"
+        },
+        {
+          "from": "R03",
+          "to": "A03",
+          "path": "M830 826.5L1070 826.5"
+        },
+        {
+          "from": "A03",
+          "to": "AI01",
+          "path": "M1070 830L1190 830"
+        },
+        {
+          "from": "AI01",
+          "to": "AI02",
+          "path": "M1190 830L1310 830"
+        },
+        {
+          "from": "AI02",
+          "to": "AI03",
+          "path": "M1310 830L1430 830"
+        },
+        {
+          "from": "AI03",
+          "to": "AI04",
+          "path": "M1430 830L1550 830"
+        },
+        {
+          "from": "AI04",
+          "to": "AI05",
+          "path": "M1550 830L1670 830"
+        },
+        {
+          "from": "AI05",
+          "to": "AI06",
+          "path": "M1670 830L1790 710"
+        },
+        {
+          "from": "AI06",
+          "to": "AI07",
+          "path": "M1790 710L1790 530"
+        },
+        {
+          "from": "AI07",
+          "to": "AI08",
+          "path": "M1790 530L1790 350"
+        }
+      ]
+    }
+  ],
+  "endpoints": [
+    {
+      "lineId": "M0",
+      "x": 446,
+      "y": 1190,
+      "label": "Foundations"
+    },
+    {
+      "lineId": "M1",
+      "x": 1677.9,
+      "y": 222.1,
+      "label": "Analysis"
+    },
+    {
+      "lineId": "M2",
+      "x": 554,
+      "y": 110,
+      "label": "Development"
+    },
+    {
+      "lineId": "M3",
+      "x": 1646,
+      "y": 1190,
+      "label": "Data Engineering"
+    },
+    {
+      "lineId": "M4",
+      "x": 950,
+      "y": 134,
+      "label": "Enterprise & Utility"
+    },
+    {
+      "lineId": "M5",
+      "x": 1706,
+      "y": 1070,
+      "label": "Remote Sensing"
+    },
+    {
+      "lineId": "M6",
+      "x": 1790,
+      "y": 254,
+      "label": "GeoAI"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "type": "FeatureCollection",
+  "name": "synthetic-city parks (valid)",
+  "synthetic": true,
+  "description": "SYNTHETIC DATA, valid sample. 6 parks. Fictional and original; not a real place. WGS 84 (EPSG:4326), lon/lat in degrees, GeoJSON per RFC 7946. See the README in this dataset folder.",
+  "features": [
+    {"type":"Feature","properties":{"park_id":"P01","name":"Kestrel Green"},"geometry":{"type":"Polygon","coordinates":[[[2.989625,0.003144],[2.992304,0.003098],[2.992316,0.006048],[2.989625,0.003144]]]}},
+    {"type":"Feature","properties":{"park_id":"P02","name":"Parkside Common"},"geometry":{"type":"Polygon","coordinates":[[[2.993802,-0.001537],[2.996856,-0.001537],[2.996856,0.000904],[2.996227,0.001537],[2.993802,0.001537],[2.993802,-0.001537]]]}},
+    {"type":"Feature","properties":{"park_id":"P03","name":"Tern Meadow"},"geometry":{"type":"Polygon","coordinates":[[[3.007579,0.002841],[3.010425,0.002975],[3.007445,0.005941],[3.007579,0.002841]]]}},
+    {"type":"Feature","properties":{"park_id":"P04","name":"Lantern Green"},"geometry":{"type":"Polygon","coordinates":[[[3.003144,-0.001357],[3.006198,-0.001537],[3.006019,0.001357],[3.003414,0.001537],[3.003144,-0.001357]]]}},
+    {"type":"Feature","properties":{"park_id":"P05","name":"Heron Fields"},"geometry":{"type":"Polygon","coordinates":[[[2.992255,-0.005853],[2.992467,-0.003095],[2.989398,-0.002999],[2.992255,-0.005853]]]}},
+    {"type":"Feature","properties":{"park_id":"P06","name":"Plover Dunes"},"geometry":{"type":"Polygon","coordinates":[[[3.007759,-0.005856],[3.010398,-0.003087],[3.007742,-0.002851],[3.007759,-0.005856]]]}}
+  ]
+}

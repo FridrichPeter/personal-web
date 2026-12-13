@@ -1,0 +1,152 @@
+[
+  {
+    "id": "osm-extract",
+    "name": "OpenStreetMap regional extract (Geofabrik)",
+    "kind": "external",
+    "summary": "A ready-made OpenStreetMap extract for a country or sub-region, so you can work with roads, buildings and places for your own area from a local file instead of querying public APIs.",
+    "provider": {
+      "name": "Geofabrik GmbH (OpenStreetMap download server)",
+      "url": "https://download.geofabrik.de/"
+    },
+    "terms": "The OpenStreetMap copyright page (https://www.openstreetmap.org/copyright, read 2026-12-11) says the data is open data under the Open Data Commons Open Database License (ODbL) from the OpenStreetMap Foundation. You may copy, distribute, transmit and adapt it if you credit OpenStreetMap and its contributors; if you alter or build upon the data, the result may be distributed only under the same license. The Geofabrik index page says the download service is offered free of charge. Read the full ODbL text before publishing a combined or derived database.",
+    "attribution": "Credit OpenStreetMap and its contributors, and make clear the data is available under the ODbL; the copyright page says a link to it can serve for the second part, and it has separate guidance for printed maps and static images. Note the extract's file name and download date in your dataset inventory.",
+    "accessNotes": "The index page shows direct download links and mentions no login (read 2026-12-11). Files are organised by continent and then country or sub-region, mainly as .osm.pbf, with .gpkg.zip offered for some regions. Continent files are very large (the index listed Europe at 33.3 GB), so pick the smallest region that covers your area. Extracts are normally updated daily. Open them with QGIS, GDAL/OGR or Osmium, and keep one local copy rather than re-downloading.",
+    "caveats": [
+      "OpenStreetMap is volunteer-contributed: completeness, tagging detail and how recently features were checked vary a lot between places, so audit your area before drawing conclusions.",
+      "An extract is a snapshot. Record its date, otherwise your results cannot be reproduced or compared later.",
+      "Share-alike conditions can attach to a database you derive from OSM and then publish. Check the licence before you merge it with other data in a public portfolio.",
+      "The public extracts leave out contributor names, user IDs and changeset IDs, so editing-history analysis needs another source."
+    ],
+    "distribution": "link-only"
+  },
+  {
+    "id": "natural-earth",
+    "name": "Natural Earth",
+    "kind": "external",
+    "summary": "Public-domain vector and raster base-map data at 1:10m, 1:50m and 1:110m scales, made for small-scale maps of the world, continents and countries rather than for local detail.",
+    "provider": {
+      "name": "Natural Earth (supported by NACIS)",
+      "url": "https://www.naturalearthdata.com/"
+    },
+    "terms": "The site's terms of use (https://www.naturalearthdata.com/about/terms-of-use/, read 2026-12-11) state that the raster and vector map data are in the public domain. You may use them in any manner, including modifying them, electronic dissemination and offset printing, and no permission is needed. The page also carries disclaimers from some of the data suppliers.",
+    "attribution": "The terms describe crediting the authors as unnecessary. A short citation is still good practice in a map footer or methods note; the terms page offers suggested citation wording.",
+    "accessNotes": "Downloads are offered from the site and the pages read mention no registration. Choose the scale first (1:110m, 1:50m or 1:10m), then the layer; check the download page for the file formats currently offered. The files are small compared with satellite scenes, and any GIS tool can open them.",
+    "caveats": [
+      "The linework is generalised for 1:10m, 1:50m and 1:110m maps. It suits country or region maps and is wrong for measuring distances or areas in a city.",
+      "Boundaries, coastlines and names are cartographic choices of the project, not a legal or survey reference.",
+      "Use it as a backdrop and for context; the analysis layers of a city project should come from local or OpenStreetMap data."
+    ],
+    "distribution": "link-only"
+  },
+  {
+    "id": "sentinel",
+    "name": "Sentinel-2 imagery (Copernicus Data Space Ecosystem)",
+    "kind": "external",
+    "summary": "Multispectral satellite scenes from the Copernicus Sentinel missions, found and downloaded through the Copernicus Data Space Ecosystem, for vegetation-index, land-cover and change-detection exercises.",
+    "provider": {
+      "name": "Copernicus Data Space Ecosystem",
+      "url": "https://dataspace.copernicus.eu/"
+    },
+    "terms": "The ecosystem's terms and conditions (https://dataspace.copernicus.eu/terms-and-conditions, read 2026-12-11) say Copernicus Sentinel data is available on a free, full and open basis and is governed by the Legal Notice on the use of Copernicus Sentinel Data and Service, which that page links to. Other portal content is for non-commercial use, may not be resold, redistributed or turned into derivative works, and must be credited. Read the Legal Notice itself for the conditions that apply to the data.",
+    "attribution": "The credit wording is set by the Legal Notice on the use of Copernicus Sentinel Data and Service; check the provider's current terms before use. In your project notes, record the product name, acquisition date, cloud-mask treatment and the terms you relied on.",
+    "accessNotes": "The home page describes the Copernicus Browser for viewing, analysing and downloading imagery in a web browser, and says you can explore directly or register for a fuller experience (read 2026-12-11). It also lists APIs (including STAC, openEO and Sentinel Hub) and a JupyterLab service; processing services may be metered or limited per account, so read the current limits. Scenes are large downloads: choose a small area of interest and only the bands you need where the tool allows.",
+    "caveats": [
+      "Optical imagery cannot see through cloud, shadow or haze. Plan for cloud masking and compare dates only when the surface is visible.",
+      "Processing level and version change pixel values, so note which product you used before comparing scenes.",
+      "Spatial resolution differs by band, and scene footprints rarely match your area, so expect to clip or mosaic.",
+      "Registration and cloud processing happen on the provider's site. This app links out and does not call those services."
+    ],
+    "distribution": "link-only"
+  },
+  {
+    "id": "landsat",
+    "name": "Landsat archive (USGS)",
+    "kind": "external",
+    "summary": "Medium-resolution multispectral scenes from the USGS Landsat archive, which reaches back to 1972. A long-record alternative to Sentinel-2 for time series and land-change work.",
+    "provider": {
+      "name": "U.S. Geological Survey (Landsat missions)",
+      "url": "https://www.usgs.gov/landsat-missions"
+    },
+    "terms": "The USGS data citation page (https://www.usgs.gov/centers/eros/data-citation, read 2026-12-11) says most images and data from the EROS Center are federally created and in the public domain, and may be used, transferred or reproduced without copyright restriction. It asks for proper credit. The Landsat missions page says archived products can be searched and downloaded at no charge from a variety of data portals. Individual products can carry their own notes, so check the product page.",
+    "attribution": "Credit USGS as the data source with a line like the example on the citation page, \"Landsat-7 image courtesy of the U.S. Geological Survey\", adjusted to the satellite you used. Record scene ID, acquisition date and collection in your dataset inventory.",
+    "accessNotes": "Several portals can search and download Landsat products. Some may ask for a free account, so check the one you choose before planning a workflow. The missions page also links an acquisition calendar and a path/row to latitude/longitude converter. Full scenes are large downloads; clip to your area of interest once you have them.",
+    "caveats": [
+      "Ground resolution is generally coarser than Sentinel-2 for most optical bands, which limits detail in small urban areas.",
+      "Landsat missions carry different sensors and the archive is organised in collections. Document sensor and collection, and be careful when you compare dates across missions.",
+      "Clouds and shadows affect optical scenes. Use the quality information supplied with each product.",
+      "Portals differ in what they offer, such as preview, clipping or cloud-hosted access. Check what your chosen portal provides."
+    ],
+    "distribution": "link-only"
+  },
+  {
+    "id": "local-open-data",
+    "name": "Local or national open-data portal (your choice)",
+    "kind": "external",
+    "summary": "Data for your own city or region from an official open-data portal that you pick yourself, such as boundaries, addresses, transport or land use. The app links out and hosts nothing.",
+    "terms": "Every portal and every dataset sets its own licence and conditions, and open licences differ on attribution, share-alike and commercial use. Read the licence on the dataset page and keep its wording and the access date with your project. Check the provider's current terms before use.",
+    "attribution": "Credit the publisher and the dataset the way its licence or portal page asks. In your dataset inventory record the licence name, the dataset URL, its version or date, and your download date.",
+    "accessNotes": "There is no fixed portal: look for a national, regional or municipal open-data portal for your area. Some portals need no sign-in, others require registration or an API key, and some are only in the local language. Check the file format (GeoJSON, GeoPackage, shapefile, CSV with coordinates, web services) and the coordinate reference system before loading.",
+    "caveats": [
+      "Completeness, update frequency and positional accuracy vary widely. State the gaps you find and spot-check a few features against another source.",
+      "Not every area has a usable portal, and rural or less-resourced regions may need OpenStreetMap or global datasets instead.",
+      "A licence can limit some uses or require share-alike. Confirm it before you publish a portfolio that includes the data.",
+      "Attribute names and codes are often in a local language. Keep the publisher's data dictionary with your copy."
+    ],
+    "distribution": "link-only"
+  },
+  {
+    "id": "synthetic-city",
+    "name": "Synthetic city fixtures",
+    "kind": "synthetic",
+    "summary": "A fictional mini-city of buildings, roads, parks and transit stops in valid and defective versions with counted defects, plus CRS sample CSVs, for practising QA, topology checks and reprojection.",
+    "terms": "Original and fictional, created for this project; no third-party data is included. Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/): you may copy, redistribute and adapt the files, including commercially, if you give credit, link to the licence and say if you made changes. The licence covers the data files only, not the generator scripts or the application code.",
+    "attribution": "Credit as: \"synthetic-city\" from The Geospatial Metro by Peter Fridrich, synthetic data, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Say if you changed the files, say that the data is synthetic, and keep LICENSE-NOTICE.md if you copy the files.",
+    "accessNotes": "Bundled with the project and needs no registration. Files are plain GeoJSON (EPSG:4326) and CSV, under 100 KB in total, so any GIS, database or scripting tool can open them. expected-qa.json lists the defect counts to check your work against. The files can be rebuilt with python -I datasets/tools/generate_synthetic.py (standard library only) and checked with datasets/tools/verify_fixtures.py.",
+    "caveats": [
+      "The place is fictional (open water near lon 3.00 / lat 0.00). Geometry is deliberately simple, with rectangular buildings and a jittered street grid, so it does not behave like real urban data.",
+      "Defects are injected on purpose and counted exactly. Real data is messier, so treat these files as a method test bed, not a benchmark.",
+      "The defective buildings file holds 63 features, not 60, because three rows re-use existing building IDs.",
+      "The distribution licence is still an open owner decision."
+    ],
+    "files": [
+      "datasets/synthetic-city/README.md",
+      "datasets/synthetic-city/LICENSE-NOTICE.md",
+      "datasets/synthetic-city/expected-qa.json",
+      "datasets/synthetic-city/valid/buildings.geojson",
+      "datasets/synthetic-city/valid/roads.geojson",
+      "datasets/synthetic-city/valid/parks.geojson",
+      "datasets/synthetic-city/valid/transit_stops.geojson",
+      "datasets/synthetic-city/defective/buildings_defects.geojson",
+      "datasets/synthetic-city/defective/roads_defects.geojson",
+      "datasets/synthetic-city/defective/transit_stops_defects.geojson",
+      "datasets/synthetic-city/crs-samples/stops_lonlat.csv",
+      "datasets/synthetic-city/crs-samples/stops_utm31n.csv"
+    ],
+    "distribution": "bundled"
+  },
+  {
+    "id": "synthetic-utility",
+    "name": "Synthetic utility network",
+    "kind": "synthetic",
+    "summary": "A toy telecom-style inventory of 24 devices, 26 ducts and 30 cables with containment links, three deliberate defects and expected trace results, for practising inventory QA and simple network traces.",
+    "terms": "Original and fictional, created for this project; it is not based on any real network, operator or confidential record. Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/): you may copy, redistribute and adapt the files, including commercially, if you give credit, link to the licence and say if you made changes. The licence covers the data files only, not the generator scripts or the application code.",
+    "attribution": "Credit as: \"synthetic-utility\" from The Geospatial Metro by Peter Fridrich, synthetic data, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Say if you changed the files, say that the data is synthetic, and keep LICENSE-NOTICE.md if you copy the files.",
+    "accessNotes": "Bundled with the project and needs no registration. Two GeoJSON files (EPSG:4326), two CSV files and an expected-results.json, about 20 KB in total. The README documents the schema, the relationships and what a trace means in this toy model. The files are produced by the same standard-library generator as synthetic-city and checked by an independent verifier script.",
+    "caveats": [
+      "A simplified teaching model of devices, ducts and cables. It is not the Esri Utility Network data model or any vendor schema, and no real infrastructure is represented.",
+      "The trace is a plain downstream walk over ducts away from the central office. There are no ports, splices, capacity, phases or rule validation.",
+      "Positions are fictional and independent of the synthetic-city roads.",
+      "The distribution licence is still an open owner decision."
+    ],
+    "files": [
+      "datasets/synthetic-utility/README.md",
+      "datasets/synthetic-utility/LICENSE-NOTICE.md",
+      "datasets/synthetic-utility/expected-results.json",
+      "datasets/synthetic-utility/devices.geojson",
+      "datasets/synthetic-utility/ducts.geojson",
+      "datasets/synthetic-utility/cables.csv",
+      "datasets/synthetic-utility/containment.csv"
+    ],
+    "distribution": "bundled"
+  }
+]

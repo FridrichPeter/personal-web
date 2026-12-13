@@ -1,0 +1,221 @@
+{
+  "version": 1,
+  "goals": [
+    {
+      "id": "analyst",
+      "name": "GIS Analyst",
+      "lineId": "M1",
+      "tagline": "Answer spatial questions with analysis, statistics and clear maps.",
+      "description": "Turn spatial questions into defensible results: vector and raster analysis, spatial statistics, network analysis and clear cartography.",
+      "routePreference": [
+        "F08",
+        "F07",
+        "A01",
+        "E01",
+        "E03",
+        "A02",
+        "R03",
+        "A03",
+        "A04",
+        "A05",
+        "A06",
+        "A07"
+      ],
+      "capstoneId": "CAP-M1"
+    },
+    {
+      "id": "developer",
+      "name": "Geospatial Developer",
+      "lineId": "M2",
+      "tagline": "Automate GIS and build web maps and services.",
+      "description": "Automate GIS with Python and build maps and services for the web, with testing, versioning and deployment.",
+      "routePreference": [
+        "F08",
+        "F07",
+        "D01",
+        "D02",
+        "D03",
+        "D04",
+        "D05",
+        "E03",
+        "D06",
+        "D07",
+        "D08",
+        "D09",
+        "D10",
+        "D11"
+      ],
+      "capstoneId": "CAP-M2"
+    },
+    {
+      "id": "data-engineer",
+      "name": "Spatial Data Engineer",
+      "lineId": "M3",
+      "tagline": "Build reliable spatial databases and pipelines.",
+      "description": "Model, load, validate and operate spatial data in databases and pipelines at production scale.",
+      "routePreference": [
+        "F08",
+        "F07",
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "D02",
+        "D05",
+        "E05",
+        "E06",
+        "E07",
+        "E08",
+        "E09",
+        "E10"
+      ],
+      "capstoneId": "CAP-M3"
+    },
+    {
+      "id": "enterprise",
+      "name": "Enterprise & Utility GIS Specialist",
+      "lineId": "M4",
+      "tagline": "Design, migrate and administer enterprise and network-centric GIS.",
+      "description": "Enterprise architectures, geodatabases, services and the data discipline behind utility and telecom network records.",
+      "routePreference": [
+        "F08",
+        "E01",
+        "E03",
+        "U01",
+        "U02",
+        "D09",
+        "U03",
+        "U04",
+        "U05",
+        "A04",
+        "U06",
+        "U07",
+        "U08",
+        "U09"
+      ],
+      "capstoneId": "CAP-M4"
+    },
+    {
+      "id": "remote-sensing",
+      "name": "Remote Sensing & EO Analyst",
+      "lineId": "M5",
+      "tagline": "Work with satellite imagery from indices to validated time series.",
+      "description": "From satellite data and spectral indices to classification, time series and validated Earth-observation projects.",
+      "routePreference": [
+        "F08",
+        "R01",
+        "R02",
+        "D02",
+        "R03",
+        "R04",
+        "A03",
+        "R05",
+        "R06",
+        "R07",
+        "R08"
+      ],
+      "capstoneId": "CAP-M5"
+    },
+    {
+      "id": "geoai",
+      "name": "GeoAI Practitioner",
+      "lineId": "M6",
+      "tagline": "Apply machine learning to spatial data with sound validation.",
+      "description": "Statistics and machine learning that respect spatial structure, plus the responsible use of modern geospatial AI.",
+      "routePreference": [
+        "F08",
+        "D02",
+        "D05",
+        "R03",
+        "A03",
+        "AI01",
+        "AI02",
+        "AI03",
+        "AI04",
+        "AI05",
+        "AI06",
+        "AI07",
+        "AI08"
+      ],
+      "capstoneId": "CAP-M6"
+    }
+  ],
+  "startingPoints": [
+    {
+      "id": "new-to-gis",
+      "name": "New to GIS",
+      "description": "No prior GIS or programming experience.",
+      "suggestedKnownStationIds": []
+    },
+    {
+      "id": "gis-analyst",
+      "name": "GIS student or analyst",
+      "description": "Comfortable with desktop GIS and basic spatial concepts.",
+      "suggestedKnownStationIds": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05"
+      ]
+    },
+    {
+      "id": "developer",
+      "name": "Software developer",
+      "description": "Can program and use version control; new to spatial concepts.",
+      "suggestedKnownStationIds": [
+        "D01",
+        "D05",
+        "D06",
+        "D07"
+      ]
+    },
+    {
+      "id": "data-engineer",
+      "name": "Data engineer",
+      "description": "Knows SQL, databases and pipelines; new to spatial data.",
+      "suggestedKnownStationIds": [
+        "D01",
+        "D02",
+        "D05",
+        "E01",
+        "E02"
+      ]
+    },
+    {
+      "id": "remote-sensing",
+      "name": "Remote sensing background",
+      "description": "Knows image data and sensors; new to GIS tooling and code.",
+      "suggestedKnownStationIds": [
+        "R01",
+        "R02"
+      ]
+    },
+    {
+      "id": "manual",
+      "name": "Choose manually",
+      "description": "Pick the skills you already know yourself.",
+      "suggestedKnownStationIds": []
+    }
+  ],
+  "weeklyHoursOptions": [
+    3,
+    5,
+    8,
+    12
+  ],
+  "ecosystems": [
+    {
+      "id": "open-source-first",
+      "name": "Open-source first"
+    },
+    {
+      "id": "esri-inclusive",
+      "name": "Include Esri tools"
+    },
+    {
+      "id": "no-preference",
+      "name": "No preference"
+    }
+  ]
+}

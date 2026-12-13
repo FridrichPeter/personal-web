@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Geospatial Metro | GIS Career Roadmap by Peter Fridrich</title>
+  <meta name="description" content="A free interactive map of geospatial skills: stations are skills, lines are career directions, transfers are shared skills. Plan a route, find free learning resources and build a portfolio project.">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#0B1C24">
+  <!--robots-->
+  <meta name="robots" content="noindex, nofollow">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'none'">
+  <link rel="canonical" href="https://peter-fridrich.eu/gis-roadmap/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://peter-fridrich.eu/gis-roadmap/">
+  <meta property="og:site_name" content="The Geospatial Metro">
+  <meta property="og:title" content="The Geospatial Metro">
+  <meta property="og:description" content="Your career. Your route. Your next stop. A free interactive learning map for geospatial skills.">
+  <meta property="og:image" content="https://peter-fridrich.eu/gis-roadmap/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="The Geospatial Metro">
+  <meta name="twitter:description" content="Your career. Your route. Your next stop. A free interactive learning map for geospatial skills.">
+  <meta name="twitter:image" content="https://peter-fridrich.eu/gis-roadmap/og-image.png">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="src/styles/app.css">
+  <script src="src/theme-init.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#app">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="#/explore" aria-label="The Geospatial Metro, home">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M4 22 L12 22 L16 14 L28 14" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="22" r="3.2" fill="var(--bg)" stroke="currentColor" stroke-width="2"/><circle cx="28" cy="14" r="3.2" fill="var(--bg)" stroke="currentColor" stroke-width="2"/></svg>
+      <span class="brand-text"><strong>The Geospatial Metro</strong><span class="brand-tag">Your career. Your route. Your next stop.</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Main">
+      <ul id="main-nav">
+        <li><a href="#/explore" data-view="explore">Explore</a></li>
+        <li><a href="#/route" data-view="route">My Route</a></li>
+        <li><a href="#/resources" data-view="resources">Resources</a></li>
+        <li><a href="#/project" data-view="project">Build a Project</a></li>
+        <li><a href="#/progress" data-view="progress">My Progress</a></li>
+      </ul>
+    </nav>
+    <div class="header-tools" id="header-tools"></div>
+  </header>
+  <div id="preview-banner" class="preview-banner" role="note" hidden></div>
+  <main id="app" tabindex="-1">
+    <p class="loading" id="loading">Loading the map…</p>
+    <noscript>
+      <div class="notice">
+        <h1>The Geospatial Metro</h1>
+        <p>This interactive map needs JavaScript. Without it, you can still read the plain files of the project: skills, prerequisites and resources are stored as JSON in the <code>content</code> folder.</p>
+      </div>
+    </noscript>
+  </main>
+  <footer class="site-footer">
+    <p><strong>The Geospatial Metro</strong> · by <a href="https://peter-fridrich.eu/" target="_blank" rel="noopener noreferrer">Peter Fridrich<span class="sr-only"> (opens in a new tab)</span></a> · <a href="#/about">About</a> · <span id="footer-version"></span></p>
+    <p class="muted small">No accounts, no tracking. Your progress stays in this browser.</p>
+  </footer>
+  <div id="live-region" class="sr-only" aria-live="polite" role="status"></div>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>

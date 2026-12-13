@@ -1,0 +1,278 @@
+[
+  {
+    "id": "M0",
+    "name": "GIS Foundations",
+    "shortName": "Foundations",
+    "color": "#D3DFE4",
+    "colorLight": "#5E7681",
+    "description": "Spatial thinking, data, coordinate systems, desktop GIS and data quality — the shared base for every other line.",
+    "destination": "First well-documented map",
+    "orderedStationIds": [
+      "F01",
+      "F02",
+      "F03",
+      "F04",
+      "F05",
+      "F06",
+      "F07",
+      "F08"
+    ],
+    "coreStationIds": [
+      "F01",
+      "F02",
+      "F03",
+      "F04",
+      "F05",
+      "F06",
+      "F07",
+      "F08"
+    ],
+    "optionalStationIds": []
+  },
+  {
+    "id": "M1",
+    "name": "GIS Analysis & Cartography",
+    "shortName": "Analysis",
+    "color": "#E9B65B",
+    "colorLight": "#8F5E00",
+    "description": "Turn spatial questions into defensible results: vector and raster analysis, spatial statistics, network analysis and clear cartography.",
+    "destination": "GIS analyst: a documented analytical project",
+    "orderedStationIds": [
+      "F08",
+      "F07",
+      "A01",
+      "E01",
+      "E03",
+      "A02",
+      "R03",
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "A07"
+    ],
+    "coreStationIds": [
+      "F08",
+      "F07",
+      "A01",
+      "A02",
+      "R03",
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "A07"
+    ],
+    "optionalStationIds": [
+      "E01",
+      "E03"
+    ]
+  },
+  {
+    "id": "M2",
+    "name": "Geospatial Development",
+    "shortName": "Development",
+    "color": "#4DB9EF",
+    "colorLight": "#0B6FA4",
+    "description": "Automate GIS with Python and build maps and services for the web, with testing, versioning and deployment.",
+    "destination": "Geospatial developer: a deployed map application",
+    "orderedStationIds": [
+      "F08",
+      "F07",
+      "D01",
+      "D02",
+      "D03",
+      "D04",
+      "D05",
+      "E03",
+      "D06",
+      "D07",
+      "D08",
+      "D09",
+      "D10",
+      "D11"
+    ],
+    "coreStationIds": [
+      "F08",
+      "F07",
+      "D01",
+      "D02",
+      "D03",
+      "D05",
+      "E03",
+      "D06",
+      "D07",
+      "D08",
+      "D09",
+      "D10",
+      "D11"
+    ],
+    "optionalStationIds": [
+      "D04"
+    ]
+  },
+  {
+    "id": "M3",
+    "name": "Spatial Data Engineering",
+    "shortName": "Data Engineering",
+    "color": "#B09AEE",
+    "colorLight": "#6540C9",
+    "description": "Model, load, validate and operate spatial data in databases and pipelines at production scale.",
+    "destination": "Spatial data engineer: a production-style pipeline",
+    "orderedStationIds": [
+      "F08",
+      "F07",
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "D02",
+      "D05",
+      "E05",
+      "E06",
+      "E07",
+      "E08",
+      "E09",
+      "E10"
+    ],
+    "coreStationIds": [
+      "F08",
+      "F07",
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "D02",
+      "D05",
+      "E05",
+      "E06",
+      "E07",
+      "E08",
+      "E10"
+    ],
+    "optionalStationIds": [
+      "E09"
+    ]
+  },
+  {
+    "id": "M4",
+    "name": "Enterprise GIS & Utility Networks",
+    "shortName": "Enterprise & Utility",
+    "color": "#E98778",
+    "colorLight": "#B7361F",
+    "description": "Enterprise architectures, geodatabases, services and the data discipline behind utility and telecom network records.",
+    "destination": "Enterprise GIS specialist: a migration with trace and QA report",
+    "orderedStationIds": [
+      "F08",
+      "E01",
+      "E03",
+      "U01",
+      "U02",
+      "D09",
+      "U03",
+      "U04",
+      "U05",
+      "A04",
+      "U06",
+      "U07",
+      "U08",
+      "U09"
+    ],
+    "coreStationIds": [
+      "F08",
+      "E01",
+      "E03",
+      "U01",
+      "U02",
+      "D09",
+      "U03",
+      "U04",
+      "U05",
+      "A04",
+      "U06",
+      "U08",
+      "U09"
+    ],
+    "optionalStationIds": [
+      "U07"
+    ]
+  },
+  {
+    "id": "M5",
+    "name": "Remote Sensing & Earth Observation",
+    "shortName": "Remote Sensing",
+    "color": "#7ACB8D",
+    "colorLight": "#25793C",
+    "description": "From satellite data and spectral indices to classification, time series and validated Earth-observation projects.",
+    "destination": "EO analyst: a validated time-series project",
+    "orderedStationIds": [
+      "F08",
+      "R01",
+      "R02",
+      "D02",
+      "R03",
+      "R04",
+      "A03",
+      "R05",
+      "R06",
+      "R07",
+      "R08"
+    ],
+    "coreStationIds": [
+      "F08",
+      "R01",
+      "R02",
+      "D02",
+      "R03",
+      "R04",
+      "A03",
+      "R05",
+      "R07",
+      "R08"
+    ],
+    "optionalStationIds": [
+      "R06"
+    ]
+  },
+  {
+    "id": "M6",
+    "name": "GeoAI & Spatial Machine Learning",
+    "shortName": "GeoAI",
+    "color": "#DB91D0",
+    "colorLight": "#9C2F8E",
+    "description": "Statistics and machine learning that respect spatial structure, plus the responsible use of modern geospatial AI.",
+    "destination": "GeoAI practitioner: a spatially validated ML evaluation",
+    "orderedStationIds": [
+      "F08",
+      "D02",
+      "D05",
+      "R03",
+      "A03",
+      "AI01",
+      "AI02",
+      "AI03",
+      "AI04",
+      "AI05",
+      "AI06",
+      "AI07",
+      "AI08"
+    ],
+    "coreStationIds": [
+      "F08",
+      "D02",
+      "D05",
+      "R03",
+      "A03",
+      "AI01",
+      "AI02",
+      "AI03",
+      "AI08"
+    ],
+    "optionalStationIds": [
+      "AI04",
+      "AI05",
+      "AI06",
+      "AI07"
+    ]
+  }
+]
