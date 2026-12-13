@@ -1,0 +1,13 @@
+{
+  "contentVersion": "0.2.0",
+  "progressSchemaVersion": 1,
+  "lastUpdated": "2026-12-13",
+  "releaseStatus": "draft",
+  "title": "The Geospatial Metro",
+  "tagline": "Your career. Your route. Your next stop.",
+  "publicNotice": "This map is a preview.",
+  "author": {
+    "name": "Peter Fridrich",
+    "url": "https://peter-fridrich.eu/"
+  }
+}

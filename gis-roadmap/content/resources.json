@@ -1,0 +1,1564 @@
+[
+  {
+    "id": "QGIS-GENTLE",
+    "title": "A Gentle Introduction to GIS (QGIS documentation)",
+    "publisher": "QGIS Project",
+    "url": "https://docs.qgis.org/latest/en/docs/gentle_gis_introduction/index.html",
+    "type": "documentation",
+    "difficulty": "beginner",
+    "access": "free",
+    "language": "en",
+    "summary": "A free, plain-language introduction to GIS from the QGIS documentation: what a GIS is, vector and raster data, attributes, topology, coordinate reference systems, map production and basic spatial analysis.",
+    "tags": [
+      "gis-basics",
+      "qgis",
+      "vector",
+      "raster",
+      "crs",
+      "concepts"
+    ],
+    "ecosystem": [
+      "open-source"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-11",
+    "accessNotes": "Free to read online without login. Opened on the date shown: the page is the index of the 'A Gentle Introduction to GIS' manual (13 sections, from 'Introducing GIS' to 'Spatial Analysis (Interpolation)'). The individual chapters were not read in full. The QGIS documentation URL redirects to the current release (3.44 at the time of checking).",
+    "licenseNotes": "Footer: © 2002-now, QGIS project; the manual lists a GNU Free Documentation License section. The licence of the page itself was not confirmed here, so treat the text as read-only learning material."
+  },
+  {
+    "id": "QGIS-TRAIN",
+    "title": "QGIS Training Manual",
+    "publisher": "QGIS Project",
+    "url": "https://docs.qgis.org/latest/en/docs/training_manual/index.html",
+    "type": "course",
+    "difficulty": "beginner",
+    "access": "free",
+    "language": "en",
+    "summary": "Hands-on QGIS course in modules: map basics and symbology, vector and raster analysis, network analysis, print layouts, plugins, web services and QGIS Server.",
+    "tags": [
+      "qgis",
+      "desktop-gis",
+      "vector-analysis",
+      "raster-analysis",
+      "cartography"
+    ],
+    "ecosystem": [
+      "open-source"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-11",
+    "accessNotes": "Readable without login. Exercises need QGIS installed locally (software terms not reviewed here). The latest address currently resolves to the QGIS 3.44 documentation set."
+  },
+  {
+    "id": "GEO-PY",
+    "title": "Geo-Python",
+    "publisher": "University of Helsinki",
+    "url": "https://geo-python.github.io/",
+    "type": "course",
+    "difficulty": "beginner",
+    "access": "unknown",
+    "language": "en",
+    "summary": "University of Helsinki course materials for learning Python programming with a geospatial focus. The listed address forwards to another host.",
+    "tags": [
+      "python",
+      "programming-basics",
+      "university-course"
+    ],
+    "ecosystem": [
+      "open-source"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-13",
+    "accessNotes": "Opened by the owner on 2026-12-13 and found working. The listed address is a stub page that forwards to a different host; access conditions, title and language of the destination site were not recorded here, so access stays unknown."
+  },
+  {
+    "id": "AUTOGIS",
+    "title": "Automating GIS Processes",
+    "publisher": "University of Helsinki",
+    "url": "https://automating-gis-processes.github.io/",
+    "type": "course",
+    "difficulty": "intermediate",
+    "access": "unknown",
+    "language": "en",
+    "summary": "University of Helsinki course on automating geospatial analysis with Python. The listed address forwards to another host.",
+    "tags": [
+      "python",
+      "gis-automation",
+      "university-course"
+    ],
+    "ecosystem": [
+      "open-source"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-13",
+    "accessNotes": "Opened by the owner on 2026-12-13 and found working. The listed address is a stub page that forwards to a different host; access conditions, title and language of the destination site were not recorded here, so access stays unknown."
+  },
+  {
+    "id": "GEOCOMP-PY",
+    "title": "Geocomputation with Python",
+    "publisher": "Michael Dorman, Anita Graser, Jakub Nowosad and Robin Lovelace (CRC Press)",
+    "url": "https://py.geocompx.org/",
+    "type": "book",
+    "difficulty": "intermediate",
+    "access": "free",
+    "language": "en",
+    "summary": "Open online book on reproducible geographic data analysis in Python: attribute and spatial operations, geometry operations, raster-vector interaction, reprojection, data I/O and map making.",
+    "tags": [
+      "python",
+      "geocomputation",
+      "spatial-operations",
+      "reprojection",
+      "map-making"
+    ],
+    "ecosystem": [
+      "open-source"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-11",
+    "accessNotes": "Online edition is readable without login or payment; a printed edition is sold by the publisher. Running the code in GitHub Codespaces requires a GitHub account."
+  },
+  {
+    "id": "GEOCOMP-R",
+    "title": "Geocomputation with R",
+    "publisher": "Robin Lovelace, Jakub Nowosad and Jannes Muenchow (CRC Press)",
+    "url": "https://r.geocompx.org/",
+    "type": "book",
+    "difficulty": "intermediate",
+    "access": "free",
+    "language": "en",
+    "summary": "Open online book on geographic data analysis in R: attribute, spatial and geometry operations, reprojection, I/O, map making, GIS bridges, statistical learning and applied case chapters.",
+    "tags": [
+      "r",
+      "geocomputation",
+      "spatial-operations",
+      "statistical-learning",
+      "map-making"
+    ],
+    "ecosystem": [
+      "open-source"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-11",
+    "accessNotes": "Online edition is readable without login; buying the print edition is optional. A GitHub account is only needed to edit pages or contribute.",
+    "licenseNotes": "Book text: Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International. Code samples: CC0 1.0. Both stated on the page."
+  },
+  {
+    "id": "ST-COURSES",
+    "title": "Spatial Thoughts OpenCourseWare",
+    "publisher": "Spatial Thoughts (Ujaval Gandhi)",
+    "url": "https://courses.spatialthoughts.com/",
+    "type": "course",
+    "difficulty": "beginner",
+    "access": "free",
+    "language": "en",
+    "summary": "Open courseware catalog with courses and workshops on QGIS, Python, GDAL, Google Earth Engine and cloud-native remote sensing, plus setup guides and course notes.",
+    "tags": [
+      "open-courseware",
+      "qgis",
+      "python",
+      "google-earth-engine",
+      "gdal"
+    ],
+    "ecosystem": [
+      "open-source",
+      "cloud"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-11",
+    "accessNotes": "Course materials are published openly without login. Google Earth Engine courses need a Google Earth Engine account and are subject to Google's terms, which were not reviewed here. Instructor-led classes and certification are offered separately by the publisher.",
+    "licenseNotes": "Page states all course materials are licensed under Creative Commons Attribution 4.0 International."
+  },
+  {
+    "id": "ST-QGIS",
+    "title": "Courses | Spatial Thoughts",
+    "publisher": "Spatial Thoughts",
+    "url": "https://spatialthoughts.com/courses/",
+    "type": "course",
+    "difficulty": "beginner",
+    "access": "freemium",
+    "language": "en",
+    "summary": "Catalog of Spatial Thoughts classes on open-source GIS, Python and AI, and cloud data engineering. Entries show level and next class dates; prices are not shown on the page.",
+    "tags": [
+      "course-catalog",
+      "qgis",
+      "instructor-led"
+    ],
+    "ecosystem": [
+      "open-source"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-13",
+    "accessNotes": "Opened by the owner on 2026-12-13 and found working. Catalog of scheduled instructor-led classes with a Cancellations and Refunds link; prices were not visible. Free self-study versions of the course materials are published separately on the Spatial Thoughts OpenCourseWare site, so this page is not itself a free lesson."
+  },
+  {
+    "id": "EPSG",
+    "title": "The EPSG Geodetic Parameter Dataset",
+    "publisher": "IOGP Geomatics Committee (Geodesy Subcommittee)",
+    "url": "https://epsg.org/",
+    "type": "documentation",
+    "difficulty": "intermediate",
+    "access": "unknown",
+    "language": "en",
+    "summary": "Official registry of coordinate reference system and coordinate transformation definitions, with text and map search, release history, guidance notes and downloadable dataset versions.",
+    "tags": [
+      "epsg",
+      "crs",
+      "coordinate-systems",
+      "registry"
+    ],
+    "ecosystem": [
+      "conceptual"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-13",
+    "accessNotes": "Opened by the owner on 2026-12-13 and found working. Search pages load without login. The page says login or registration is needed to include deprecated items, search remarks and export results. A separate Terms of Use page exists and was not reviewed, so free use is not confirmed."
+  },
+  {
+    "id": "LEARN-OSM",
+    "title": "LearnOSM",
+    "publisher": "Humanitarian OpenStreetMap Team (HOT)",
+    "url": "https://learnosm.org/en/",
+    "type": "tutorial",
+    "difficulty": "beginner",
+    "access": "free",
+    "language": "en",
+    "summary": "Step-by-step guides on mapping in OpenStreetMap with the iD editor, plus guides on using OSM data, humanitarian mapping and running workshops. Aimed mainly at new contributors.",
+    "tags": [
+      "openstreetmap",
+      "osm-editing",
+      "open-data"
+    ],
+    "ecosystem": [
+      "open-source"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-11",
+    "accessNotes": "Landing page loads without login or payment prompts. No content licence or update dates were visible on the landing page."
+  },
+  {
+    "id": "GEOFABRIK",
+    "title": "Geofabrik Download Server",
+    "publisher": "Geofabrik GmbH",
+    "url": "https://download.geofabrik.de/",
+    "type": "dataset",
+    "difficulty": "beginner",
+    "access": "free",
+    "language": "en",
+    "summary": "Download server for OpenStreetMap data extracts by continent, country and region, in PBF and for some areas zipped GeoPackage form, normally refreshed daily.",
+    "tags": [
+      "openstreetmap",
+      "osm-extracts",
+      "odbl",
+      "open-data"
+    ],
+    "ecosystem": [
+      "open-source"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-11",
+    "accessNotes": "Offered free of charge according to the site. Extracts omit user names, user IDs and changeset IDs. Whole-continent files are very large (the page lists 33.3 GB for Europe), so choose a country or region extract.",
+    "licenseNotes": "Footer states: data created by OpenStreetMap contributors, licence ODbL 1.0."
+  },
+  {
+    "id": "NATURAL-EARTH",
+    "title": "Natural Earth",
+    "publisher": "Natural Earth",
+    "url": "https://www.naturalearthdata.com/",
+    "type": "dataset",
+    "difficulty": "beginner",
+    "access": "free",
+    "language": "en",
+    "summary": "Public-domain vector and raster base-map data at 1:10m, 1:50m and 1:110m scales, free for any project; suited to small-scale background maps rather than local analysis.",
+    "tags": [
+      "natural-earth",
+      "basemap",
+      "public-domain",
+      "open-data"
+    ],
+    "ecosystem": [
+      "open-source"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-11",
+    "accessNotes": "Page describes the data as free for use in any type of project and points to a Terms of Use page, which was not opened. Data are small-scale generalised layers and not suitable for precise local work.",
+    "licenseNotes": "Page states Natural Earth is a public domain map dataset."
+  },
+  {
+    "id": "ESRI-LEARN",
+    "title": "Esri Learn ArcGIS lessons",
+    "publisher": "Esri",
+    "url": "https://learn.arcgis.com/en-us/",
+    "type": "tutorial",
+    "difficulty": "beginner",
+    "access": "unknown",
+    "language": "en",
+    "summary": "Esri's collection of hands-on ArcGIS lessons and tutorials. The seed address returned HTTP 404 on 2026-12-11, so the catalog needs a replacement link before it can be recommended.",
+    "tags": [
+      "arcgis",
+      "esri",
+      "tutorials"
+    ],
+    "ecosystem": [
+      "esri"
+    ],
+    "verification": "broken",
+    "accessNotes": "Seed address returned 404 on two attempts. Esri lessons usually need ArcGIS software or an account; requirements vary per lesson and were not checked. Title is taken from the seed, not observed."
+  },
+  {
+    "id": "OGC",
+    "title": "OGC Standards",
+    "publisher": "Open Geospatial Consortium (OGC)",
+    "url": "https://www.ogc.org/standards/",
+    "type": "documentation",
+    "difficulty": "intermediate",
+    "access": "free",
+    "language": "en",
+    "summary": "Index of Open Geospatial Consortium standards grouped into OGC APIs, web services such as WMS, WFS and WMTS, and data models and encodings such as GeoJSON, GML, KML and GeoTIFF.",
+    "tags": [
+      "ogc",
+      "standards",
+      "web-services",
+      "data-formats"
+    ],
+    "ecosystem": [
+      "conceptual"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-11",
+    "accessNotes": "Readable without login; the page description calls the specifications royalty-free. Software that implements them has its own licences. The documents are specifications, not lessons."
+  },
+  {
+    "id": "OGC-API",
+    "title": "OGC API - Features",
+    "publisher": "Open Geospatial Consortium (OGC)",
+    "url": "https://ogcapi.ogc.org/features/",
+    "type": "documentation",
+    "difficulty": "intermediate",
+    "access": "free",
+    "language": "en",
+    "summary": "Project page for OGC API - Features, the web standard for querying and sharing vector features, with links to the multi-part specification, OpenAPI definitions and an overview page.",
+    "tags": [
+      "ogc-api",
+      "features",
+      "web-api",
+      "standards"
+    ],
+    "ecosystem": [
+      "conceptual"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-11",
+    "accessNotes": "Readable without login. The page shows a cookie-consent prompt that lists analytics cookies."
+  },
+  {
+    "id": "GDAL",
+    "title": "GDAL Tutorials",
+    "publisher": "GDAL project",
+    "url": "https://gdal.org/en/stable/tutorials/",
+    "type": "tutorial",
+    "difficulty": "intermediate",
+    "access": "free",
+    "language": "en",
+    "summary": "Index of GDAL tutorials: raster and vector API walkthroughs, warping and reprojection, geotransforms, gridding, terrain models and external gentle introductions. Mostly API-oriented.",
+    "tags": [
+      "gdal",
+      "ogr",
+      "raster",
+      "vector",
+      "reprojection"
+    ],
+    "ecosystem": [
+      "open-source"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-11",
+    "accessNotes": "Readable without login. GDAL itself is separate software whose install and licence terms were not reviewed here. The stable address tracks the current stable documentation."
+  },
+  {
+    "id": "PYTHON",
+    "title": "The Python Tutorial",
+    "publisher": "Python Software Foundation",
+    "url": "https://docs.python.org/3/tutorial/",
+    "type": "tutorial",
+    "difficulty": "beginner",
+    "access": "free",
+    "language": "en",
+    "summary": "Official Python tutorial for readers who already know programming: control flow, functions, data structures, modules, virtual environments and error handling.",
+    "tags": [
+      "python",
+      "programming-basics",
+      "official-docs"
+    ],
+    "ecosystem": [
+      "open-source"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-11",
+    "accessNotes": "Readable without login or payment. The page states it is written for programmers new to Python, not for people new to programming; the version shown was Python 3.15.3.",
+    "licenseNotes": "Page states the documentation is under the Python Software Foundation License Version 2, with code examples additionally under the Zero Clause BSD License."
+  },
+  {
+    "id": "GEOPANDAS",
+    "title": "GeoPandas Getting Started",
+    "publisher": "GeoPandas project",
+    "url": "https://geopandas.org/en/stable/getting_started.html",
+    "type": "tutorial",
+    "difficulty": "intermediate",
+    "access": "free",
+    "language": "en",
+    "summary": "Entry page of the GeoPandas documentation: installation advice and pointers to the getting-started tutorial, user guide and API reference for working with geographic tables in Python.",
+    "tags": [
+      "geopandas",
+      "python",
+      "vector-data"
+    ],
+    "ecosystem": [
+      "open-source"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-11",
+    "accessNotes": "Readable without login. The version shown on the page was GeoPandas 1.2.1. The page itself is an installation and orientation page; the tutorial and user guide are linked from it."
+  },
+  {
+    "id": "SHAPELY",
+    "title": "Shapely documentation",
+    "publisher": "Shapely project",
+    "url": "https://shapely.readthedocs.io/en/stable/",
+    "type": "documentation",
+    "difficulty": "intermediate",
+    "access": "free",
+    "language": "en",
+    "summary": "Documentation for Shapely, a Python package for creating and analysing planar geometries on top of GEOS, including array-oriented operations and notes on multithreading.",
+    "tags": [
+      "shapely",
+      "python",
+      "geometry",
+      "geos"
+    ],
+    "ecosystem": [
+      "open-source"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-11",
+    "accessNotes": "Readable without login. The version shown on the page was Shapely 2.2.0. The package is described on the page as BSD-licensed; Shapely works on planar geometry and does not handle coordinate systems itself."
+  },
+  {
+    "id": "PYPROJ",
+    "title": "pyproj documentation",
+    "publisher": "pyproj project",
+    "url": "https://pyproj4.github.io/pyproj/stable/",
+    "type": "documentation",
+    "difficulty": "intermediate",
+    "access": "free",
+    "language": "en",
+    "summary": "Documentation for pyproj, the Python interface to PROJ: coordinate reference systems, transformers, transformation grids, a getting-started page and a gotchas FAQ.",
+    "tags": [
+      "pyproj",
+      "python",
+      "crs",
+      "coordinate-transformation"
+    ],
+    "ecosystem": [
+      "open-source"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-11",
+    "accessNotes": "Readable without login. The version shown on the page was pyproj 3.7.2; the page notes that pyproj wheels do not include transformation grids."
+  },
+  {
+    "id": "PYQGIS",
+    "title": "PyQGIS Developer Cookbook",
+    "publisher": "QGIS Project",
+    "url": "https://docs.qgis.org/latest/en/docs/pyqgis_developer_cookbook/index.html",
+    "type": "documentation",
+    "difficulty": "intermediate",
+    "access": "free",
+    "language": "en",
+    "summary": "Developer cookbook for scripting QGIS and writing plugins in Python, organised as short recipes with chapters on processing algorithms, decorators and map composition.",
+    "tags": [
+      "pyqgis",
+      "qgis",
+      "python",
+      "scripting"
+    ],
+    "ecosystem": [
+      "open-source"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-11",
+    "accessNotes": "Readable without login. The latest address currently resolves to the QGIS 3.44 documentation set; the QGIS project hub also lists a 4.4 set, so code samples may differ between release lines."
+  },
+  {
+    "id": "ARCPY",
+    "title": "ArcGIS Pro Python reference",
+    "publisher": "Esri",
+    "url": "https://doc.esri.com/en/arcgis-pro/latest/arcpy/main/arcgis-pro-arcpy-reference.html",
+    "type": "documentation",
+    "difficulty": "intermediate",
+    "access": "license-required",
+    "language": "en",
+    "summary": "Esri reference for ArcPy: Python in ArcGIS Pro, geoprocessing from Python, ArcPy functions, classes and modules, and building custom geoprocessing tools.",
+    "tags": [
+      "arcpy",
+      "arcgis-pro",
+      "python",
+      "geoprocessing"
+    ],
+    "ecosystem": [
+      "esri"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-11",
+    "accessNotes": "Reference pages are readable without login, but ArcPy is provided with ArcGIS Pro, which needs an Esri licence for practical work. Not free software; no open-source equivalent is implied."
+  },
+  {
+    "id": "ARCGIS-PY",
+    "title": "ArcGIS API for Python",
+    "publisher": "Esri",
+    "url": "https://developers.arcgis.com/python/",
+    "type": "documentation",
+    "difficulty": "intermediate",
+    "access": "license-required",
+    "language": "en",
+    "summary": "Esri developer documentation for the ArcGIS API for Python: organisation administration, content management, spatial analysis and data science, with tutorials, samples and notebooks.",
+    "tags": [
+      "arcgis-api-for-python",
+      "arcgis-online",
+      "python",
+      "web-gis"
+    ],
+    "ecosystem": [
+      "esri"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-11",
+    "accessNotes": "Documentation is readable without login. The page states that an ArcGIS Location Platform or ArcGIS Online account is required to use the services, and the library targets ArcGIS Online and ArcGIS Enterprise, which are licensed Esri products. Version shown: 2.4.4."
+  },
+  {
+    "id": "GIT",
+    "title": "Pro Git",
+    "publisher": "Scott Chacon and Ben Straub (Apress), hosted on git-scm.com",
+    "url": "https://git-scm.com/book/en/v2",
+    "type": "book",
+    "difficulty": "beginner",
+    "access": "free",
+    "language": "en",
+    "summary": "Free book on Git covering getting started, basic recording of changes, branching and merging, remotes, distributed workflows and using GitHub.",
+    "tags": [
+      "git",
+      "version-control",
+      "github"
+    ],
+    "ecosystem": [
+      "open-source"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-11",
+    "accessNotes": "Readable online without login; an ebook download and print versions are offered. The page labels it the 2nd Edition (2014), updated with contributor corrections.",
+    "licenseNotes": "Page states all content is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 3.0."
+  },
+  {
+    "id": "GITHUB-SKILLS",
+    "title": "GitHub Skills",
+    "publisher": "GitHub",
+    "url": "https://skills.github.com/",
+    "type": "interactive",
+    "difficulty": "beginner",
+    "access": "unknown",
+    "language": "en",
+    "summary": "GitHub's interactive learning courses. The seed address only forwards to a different GitHub address named GitHub Learn.",
+    "tags": [
+      "github",
+      "git",
+      "interactive-learning"
+    ],
+    "ecosystem": [
+      "cloud"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-13",
+    "accessNotes": "Opened by the owner on 2026-12-13 and found working. The listed address is a stub page that forwards to a different host. Whether a GitHub account is required was not inspected. Title is taken from the seed; the stub itself reads Redirecting to GitHub Learn."
+  },
+  {
+    "id": "MDN",
+    "title": "Learn web development",
+    "publisher": "Mozilla and MDN contributors",
+    "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development",
+    "type": "course",
+    "difficulty": "beginner",
+    "access": "free",
+    "language": "en",
+    "summary": "Structured front-end tutorials from complete-beginner setup through core HTML, CSS and JavaScript modules to extension topics, with skill tests and challenges.",
+    "tags": [
+      "html",
+      "css",
+      "javascript",
+      "web-development"
+    ],
+    "ecosystem": [
+      "conceptual"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-11",
+    "accessNotes": "Readable without login. The page notes a partner video course from Scrimba, separate from the free articles. The page carried the note Last updated: August 2025.",
+    "licenseNotes": "Footer states content is available under a Creative Commons licence; the specific licence was not read."
+  },
+  {
+    "id": "LEAFLET",
+    "title": "Leaflet Quick Start Guide",
+    "publisher": "Leaflet project",
+    "url": "https://leafletjs.com/examples/quick-start/",
+    "type": "tutorial",
+    "difficulty": "beginner",
+    "access": "free",
+    "language": "en",
+    "summary": "Step-by-step guide to a first Leaflet web map: preparing the page, adding a tile layer, markers, polylines and popups, and handling events.",
+    "tags": [
+      "leaflet",
+      "web-mapping",
+      "javascript"
+    ],
+    "ecosystem": [
+      "open-source"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-11",
+    "accessNotes": "Readable without login. The page as fetched is marked for Leaflet 2.0 beta and loads the 2.0.0-beta.6 build from a CDN in its example. The example uses OpenStreetMap tiles and the page stresses attribution."
+  },
+  {
+    "id": "MAPLIBRE",
+    "title": "MapLibre GL JS examples",
+    "publisher": "MapLibre",
+    "url": "https://maplibre.org/maplibre-gl-js/docs/examples/",
+    "type": "tutorial",
+    "difficulty": "intermediate",
+    "access": "free",
+    "language": "en",
+    "summary": "Gallery of runnable MapLibre GL JS examples grouped into map basics, sources such as GeoJSON and raster or vector tiles, layers, 3D terrain and globe, labels, and interactivity.",
+    "tags": [
+      "maplibre",
+      "web-mapping",
+      "vector-tiles",
+      "javascript"
+    ],
+    "ecosystem": [
+      "open-source"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-11",
+    "accessNotes": "Readable without login. Some examples use third-party services, for example Nominatim geocoding; their usage terms were not reviewed. The page HTML title is Overview - MapLibre GL JS."
+  },
+  {
+    "id": "OPENLAYERS",
+    "title": "OpenLayers Examples",
+    "publisher": "OpenLayers project",
+    "url": "https://openlayers.org/en/latest/examples/",
+    "type": "tutorial",
+    "difficulty": "intermediate",
+    "access": "unknown",
+    "language": "en",
+    "summary": "Examples page of the OpenLayers web mapping library. The example gallery is generated by JavaScript, so it needs a browser with scripting enabled.",
+    "tags": [
+      "openlayers",
+      "web-mapping",
+      "javascript"
+    ],
+    "ecosystem": [
+      "open-source"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-13",
+    "accessNotes": "Opened by the owner in a browser on 2026-12-13 and found working. The page loads without login; the example list is rendered client-side, so automated fetches cannot see it. Versions, dates and licence statements were not recorded."
+  },
+  {
+    "id": "FASTAPI",
+    "title": "FastAPI Tutorial - User Guide",
+    "publisher": "FastAPI project",
+    "url": "https://fastapi.tiangolo.com/tutorial/",
+    "type": "tutorial",
+    "difficulty": "intermediate",
+    "access": "free",
+    "language": "en",
+    "summary": "Step-by-step guide to building web APIs with FastAPI: path and query parameters, request bodies, validation, plus further sections on databases, bigger applications, security and testing.",
+    "tags": [
+      "fastapi",
+      "python",
+      "rest-api",
+      "web-framework"
+    ],
+    "ecosystem": [
+      "open-source"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-11",
+    "accessNotes": "Readable without login. The page carries a banner for a hosted product called FastAPI Cloud and sponsor logos; these are not part of the tutorial pages reviewed. No version or date was visible."
+  },
+  {
+    "id": "PYTEST",
+    "title": "pytest documentation",
+    "publisher": "pytest-dev team",
+    "url": "https://docs.pytest.org/en/stable/",
+    "type": "documentation",
+    "difficulty": "intermediate",
+    "access": "free",
+    "language": "en",
+    "summary": "Documentation for the pytest testing framework: getting started, how-to guides on assertions, fixtures, parametrization, temporary files, monkeypatching, plugins and logging.",
+    "tags": [
+      "pytest",
+      "python",
+      "testing",
+      "fixtures"
+    ],
+    "ecosystem": [
+      "open-source"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-11",
+    "accessNotes": "Readable without login. No version number or update date was visible on the landing page."
+  },
+  {
+    "id": "DOCKER",
+    "title": "Docker Learn",
+    "publisher": "Docker",
+    "url": "https://docs.docker.com/learn/",
+    "type": "course",
+    "difficulty": "beginner",
+    "access": "free",
+    "language": "en",
+    "summary": "Docker's learning hub with guided paths, videos and hands-on guides, including a beginner path on containers and images, keeping data and running with Docker Compose.",
+    "tags": [
+      "docker",
+      "containers",
+      "docker-compose"
+    ],
+    "ecosystem": [
+      "open-source",
+      "commercial"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-11",
+    "accessNotes": "Learning content is readable without login. Docker Desktop and Docker Hub have their own terms and account options, which were not reviewed here. The seed address now redirects to this hub."
+  },
+  {
+    "id": "GITHUB-ACTIONS",
+    "title": "GitHub Actions documentation",
+    "publisher": "GitHub",
+    "url": "https://docs.github.com/en/actions",
+    "type": "documentation",
+    "difficulty": "intermediate",
+    "access": "freemium",
+    "language": "en",
+    "summary": "GitHub's documentation for Actions: quickstart, core concepts, GitHub-hosted runners, writing and triggering workflows, security guidance and billing information.",
+    "tags": [
+      "github-actions",
+      "ci-cd",
+      "automation"
+    ],
+    "ecosystem": [
+      "cloud"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-11",
+    "accessNotes": "Documentation is readable without login. Running workflows needs a GitHub account and uses GitHub-hosted runner capacity; the navigation has a Billing and usage section and the footer a Pricing link, and the limits for a given plan were not reviewed."
+  },
+  {
+    "id": "POSTGRES",
+    "title": "PostgreSQL Documentation: Part I. Tutorial",
+    "publisher": "PostgreSQL Global Development Group",
+    "url": "https://www.postgresql.org/docs/current/tutorial.html",
+    "type": "tutorial",
+    "difficulty": "beginner",
+    "access": "free",
+    "language": "en",
+    "summary": "Hands-on introduction to PostgreSQL: installing, creating and accessing a database, core SQL (tables, queries, joins, aggregates) and a few advanced features such as views, foreign keys and transactions.",
+    "tags": [
+      "postgresql",
+      "sql",
+      "relational-database",
+      "tutorial"
+    ],
+    "ecosystem": [
+      "open-source"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-11",
+    "accessNotes": "Readable without registration. Hands-on parts need a PostgreSQL server that the learner installs or can reach."
+  },
+  {
+    "id": "POSTGIS-WORKSHOP",
+    "title": "Introduction to PostGIS",
+    "publisher": "PostGIS Project",
+    "url": "https://www.postgis.net/workshops/postgis-intro/",
+    "type": "tutorial",
+    "difficulty": "beginner",
+    "access": "free",
+    "language": "en",
+    "summary": "Self-paced workshop that builds a spatial database from scratch: loading data, simple SQL, geometries, spatial relationships and joins, indexing, projections and validity, with exercises and a downloadable data bundle.",
+    "tags": [
+      "postgis",
+      "spatial-sql",
+      "spatial-database",
+      "workshop"
+    ],
+    "ecosystem": [
+      "open-source"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-11",
+    "accessNotes": "Free to read without registration. The exercises need a local PostgreSQL/PostGIS installation (the workshop has an installation module) and the downloadable data bundle.",
+    "licenseNotes": "Page states the workshop text is under Creative Commons Attribution-ShareAlike 3.0 (attribution required); the bundled data is described as public domain and the software as open source."
+  },
+  {
+    "id": "POSTGIS-DOC",
+    "title": "PostGIS Manual",
+    "publisher": "PostGIS Development Group",
+    "url": "https://postgis.net/docs/",
+    "type": "documentation",
+    "difficulty": "intermediate",
+    "access": "free",
+    "language": "en",
+    "summary": "Official manual for the PostGIS spatial extension of PostgreSQL: how GIS objects are stored, GiST-based spatial indexes and the functions for analysing and processing them. The landing page serves a development build.",
+    "tags": [
+      "postgis",
+      "spatial-sql",
+      "reference",
+      "spatial-functions"
+    ],
+    "ecosystem": [
+      "open-source"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-11",
+    "accessNotes": "Free to read without registration. At check time the /docs/ landing page showed a development-version manual (3.7.1dev, built 9 Dec 2026); choose the manual version that matches the installed PostGIS when following along.",
+    "licenseNotes": "Page states the manual is under Creative Commons Attribution-ShareAlike 3.0 and asks for attribution to the PostGIS Project."
+  },
+  {
+    "id": "FME-ACADEMY",
+    "title": "FME Academy",
+    "publisher": "Safe Software",
+    "url": "https://academy.safe.com/",
+    "type": "course",
+    "difficulty": "beginner",
+    "access": "unknown",
+    "language": "en",
+    "summary": "Training portal from the makers of FME with live training, free learning paths and an on-demand course catalog for the FME data-integration platform; a commercial counterpart to code-based ETL.",
+    "tags": [
+      "fme",
+      "etl",
+      "data-integration",
+      "commercial-software"
+    ],
+    "ecosystem": [
+      "commercial"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-13",
+    "accessNotes": "Opened by the owner on 2026-12-13 and found working. Home page says the FME learning paths are free and also advertises live training and a full catalog; it has a Sign In button. Not visible: whether an account is needed for the free paths, what live or catalog courses cost, and which FME licence or trial the exercises require. FME is commercial software from Safe Software."
+  },
+  {
+    "id": "PREFECT",
+    "title": "Prefect Documentation",
+    "publisher": "Prefect",
+    "url": "https://docs.prefect.io/",
+    "type": "documentation",
+    "difficulty": "intermediate",
+    "access": "free",
+    "language": "en",
+    "summary": "Documentation for Prefect, an open-source Python workflow orchestration engine: install, quickstart, concepts and how-to guides covering scheduling, retries, state tracking and monitoring of data pipelines.",
+    "tags": [
+      "prefect",
+      "orchestration",
+      "data-pipelines",
+      "python",
+      "workflow"
+    ],
+    "ecosystem": [
+      "open-source"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-11",
+    "accessNotes": "Readable without registration. The introduction describes an open-source engine that runs wherever Python runs, so a local route exists; hosted or paid Prefect offerings were not reviewed."
+  },
+  {
+    "id": "GEOPARQUET",
+    "title": "GeoParquet",
+    "publisher": "GeoParquet project (incubating OGC standard)",
+    "url": "https://geoparquet.org/",
+    "type": "documentation",
+    "difficulty": "intermediate",
+    "access": "free",
+    "language": "en",
+    "summary": "Landing page for GeoParquet, an encoding that stores vector geometries in Apache Parquet files. Explains the goals, lists supporting software and a browser validator, and links to the v2.0.0 specification.",
+    "tags": [
+      "geoparquet",
+      "parquet",
+      "cloud-native",
+      "vector-data",
+      "specification"
+    ],
+    "ecosystem": [
+      "open-source"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-11",
+    "accessNotes": "Readable without registration. The specification text itself is reached through links from this page and was not opened."
+  },
+  {
+    "id": "STAC",
+    "title": "SpatioTemporal Asset Catalog (STAC)",
+    "publisher": "STAC community",
+    "url": "https://stacspec.org/",
+    "type": "documentation",
+    "difficulty": "intermediate",
+    "access": "free",
+    "language": "en",
+    "summary": "Community website for STAC, a specification for cataloguing geospatial assets such as imagery. Navigation points to the spec, tutorials, tools, datasets and the STAC Index.",
+    "tags": [
+      "stac",
+      "catalog",
+      "specification",
+      "earth-observation"
+    ],
+    "ecosystem": [
+      "open-source"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-13",
+    "accessNotes": "Opened by the owner on 2026-12-13 and found working. Readable without login. At the earlier automated check the page served unrendered template text (root.meta.title and root.meta.description) instead of a real title and description, and does not spell out what STAC stands for, so its identity was judged from navigation labels only.",
+    "licenseNotes": "Page footer states a Creative Commons Attribution 4.0 International licence."
+  },
+  {
+    "id": "COG",
+    "title": "Cloud Optimized GeoTIFF",
+    "publisher": "Cloud Optimized GeoTIFF community",
+    "url": "https://cogeo.org/",
+    "type": "documentation",
+    "difficulty": "intermediate",
+    "access": "free",
+    "language": "en",
+    "summary": "Overview site for Cloud Optimized GeoTIFF, a regular GeoTIFF organised so that clients can fetch only the parts they need over HTTP range requests; covers why, how it works, getting started and implementations.",
+    "tags": [
+      "cog",
+      "geotiff",
+      "cloud-native",
+      "raster"
+    ],
+    "ecosystem": [
+      "open-source"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-11",
+    "accessNotes": "Readable without registration. Some page text (for example QGIS 3.2 support and 'tutorial coming soon') looks dated and no update date is shown, so check statements against current software before relying on them."
+  },
+  {
+    "id": "DUCKDB",
+    "title": "Spatial Extension",
+    "publisher": "DuckDB Foundation",
+    "url": "https://duckdb.org/docs/stable/core_extensions/spatial/overview",
+    "type": "documentation",
+    "difficulty": "intermediate",
+    "access": "free",
+    "language": "en",
+    "summary": "Overview page of DuckDB's spatial extension, which adds geospatial data processing to the DuckDB SQL engine. Shows how to install and load it (it is not autoloaded) and where to go next.",
+    "tags": [
+      "duckdb",
+      "spatial-sql",
+      "analytics",
+      "geoparquet"
+    ],
+    "ecosystem": [
+      "open-source"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-11",
+    "accessNotes": "Readable without registration. The seed /docs/stable/ URL returns a small client-side redirect page that points to the 2.0 docs; the 2.0 page loaded normally."
+  },
+  {
+    "id": "ESRI-ARCH",
+    "title": "ArcGIS Architecture Center",
+    "publisher": "Esri",
+    "url": "https://architecture.arcgis.com/en/",
+    "type": "documentation",
+    "difficulty": "intermediate",
+    "access": "free",
+    "language": "en",
+    "summary": "Esri's guidance site on designing, building and operating ArcGIS as an enterprise system, organised around the ArcGIS Well-Architected Framework, with sections for pillars, patterns, practices and a library.",
+    "tags": [
+      "arcgis",
+      "architecture",
+      "enterprise-gis",
+      "well-architected"
+    ],
+    "ecosystem": [
+      "esri"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-11",
+    "accessNotes": "Reading the guidance needed no login. Building or operating the ArcGIS systems it describes needs Esri software and licences, which are not free."
+  },
+  {
+    "id": "ESRI-UN",
+    "title": "What is a utility network?",
+    "publisher": "Esri",
+    "url": "https://doc.esri.com/en/arcgis-pro/latest/help/data/utility-network/what-is-a-utility-network-.html",
+    "type": "documentation",
+    "difficulty": "intermediate",
+    "access": "free",
+    "language": "en",
+    "summary": "Esri documentation page introducing the ArcGIS utility network: what it models (electric, gas, water, telecommunications), how it can be deployed, and what you can visualise, edit and trace with it.",
+    "tags": [
+      "arcgis-pro",
+      "utility-network",
+      "network-modeling",
+      "telecom"
+    ],
+    "ecosystem": [
+      "esri"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-11",
+    "accessNotes": "Page readable without login. Hands-on work needs ArcGIS Pro and a utility network deployment (single-user on a file or mobile geodatabase, or enterprise through ArcGIS Enterprise, as the page describes); licensing is not stated on this page and is not free by default, so check Esri's current terms."
+  },
+  {
+    "id": "ESRI-REST",
+    "title": "ArcGIS REST APIs documentation",
+    "publisher": "Esri",
+    "url": "https://developers.arcgis.com/rest/",
+    "type": "documentation",
+    "difficulty": "intermediate",
+    "access": "free",
+    "language": "en",
+    "summary": "Esri's documentation for the ArcGIS REST APIs: location services, analysis services, content management, a list of all services, enterprise administration, and security and authentication topics.",
+    "tags": [
+      "arcgis",
+      "rest-api",
+      "gis-services",
+      "feature-service"
+    ],
+    "ecosystem": [
+      "esri"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-11",
+    "accessNotes": "Documentation readable without login. Calling many ArcGIS services needs an ArcGIS account, API key or token and may fall under Esri licensing or usage terms; this page does not spell those out, so check Esri's current terms."
+  },
+  {
+    "id": "GEOSERVER",
+    "title": "GeoServer User Manual",
+    "publisher": "GeoServer project",
+    "url": "https://docs.geoserver.org/stable/en/user/",
+    "type": "documentation",
+    "difficulty": "intermediate",
+    "access": "free",
+    "language": "en",
+    "summary": "User manual for the GeoServer map and feature server: installation, web administration, publishing shapefiles, GeoTIFFs and PostGIS tables, styling with SLD and CSS, and WMS/WFS settings.",
+    "tags": [
+      "geoserver",
+      "ogc-services",
+      "wms",
+      "wfs",
+      "publishing"
+    ],
+    "ecosystem": [
+      "open-source"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-13",
+    "accessNotes": "Opened by the owner on 2026-12-13 and found working. Readable without login. At the earlier automated check the /stable/ URL served the GeoServer 3.0 manual with a banner saying 'You're not viewing the stable version', so the URL and the version label disagree."
+  },
+  {
+    "id": "QGIS-SERVER",
+    "title": "QGIS Server Guide/Manual",
+    "publisher": "QGIS Project",
+    "url": "https://docs.qgis.org/latest/en/docs/server_manual/index.html",
+    "type": "documentation",
+    "difficulty": "intermediate",
+    "access": "free",
+    "language": "en",
+    "summary": "Manual for QGIS Server, which publishes QGIS projects as web services: installation, serving a project, WMS/WFS/WCS/WMTS and OGC API Features, plugins, logging and container deployment.",
+    "tags": [
+      "qgis-server",
+      "ogc-services",
+      "wms",
+      "wfs",
+      "ogc-api-features"
+    ],
+    "ecosystem": [
+      "open-source"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-11",
+    "accessNotes": "Readable without registration. The /latest/ alias redirected to the 3.44 manual (page footer: last updated 2026-12-01), while the version menu also lists 4.4; check which release learners should follow."
+  },
+  {
+    "id": "OWASP",
+    "title": "OWASP Cheat Sheet Series",
+    "publisher": "OWASP",
+    "url": "https://cheatsheetseries.owasp.org/",
+    "type": "documentation",
+    "difficulty": "intermediate",
+    "access": "free",
+    "language": "en",
+    "summary": "Collection of short, practical application-security cheat sheets on topics such as authentication, authorization and access control, including sheets on LLM prompt injection prevention and AI agent security.",
+    "tags": [
+      "security",
+      "owasp",
+      "authentication",
+      "authorization",
+      "llm-security"
+    ],
+    "ecosystem": [
+      "conceptual"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-11",
+    "accessNotes": "Free to read without registration.",
+    "licenseNotes": "Page footer states the work is licensed under Creative Commons Attribution-ShareAlike 4.0 International."
+  },
+  {
+    "id": "NETWORKX",
+    "title": "NetworkX Tutorial",
+    "publisher": "NetworkX Developers",
+    "url": "https://networkx.org/documentation/stable/tutorial.html",
+    "type": "tutorial",
+    "difficulty": "beginner",
+    "access": "free",
+    "language": "en",
+    "summary": "Introductory NetworkX tutorial on creating graphs, adding nodes and edges and querying them; the Python graph vocabulary needed for shortest-path, connectivity and network-modelling work.",
+    "tags": [
+      "networkx",
+      "graph-theory",
+      "python",
+      "network-analysis"
+    ],
+    "ecosystem": [
+      "open-source"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-11",
+    "accessNotes": "Readable without registration; run the examples in a local Python environment with NetworkX installed."
+  },
+  {
+    "id": "OSMNX",
+    "title": "OSMnx documentation",
+    "publisher": "Geoff Boeing (OSMnx project)",
+    "url": "https://osmnx.readthedocs.io/en/stable/",
+    "type": "documentation",
+    "difficulty": "intermediate",
+    "access": "free",
+    "language": "en",
+    "summary": "Documentation for OSMnx, a Python package that downloads, models, analyses and visualises street networks and other geospatial features from OpenStreetMap; includes installation, getting started and reference.",
+    "tags": [
+      "osmnx",
+      "openstreetmap",
+      "street-networks",
+      "python",
+      "network-analysis"
+    ],
+    "ecosystem": [
+      "open-source"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-11",
+    "accessNotes": "Readable without registration. The package pulls OpenStreetMap data, whose licence requires attribution (the page links the OSM copyright notice) and depends on OSM services being available."
+  },
+  {
+    "id": "PYSAL",
+    "title": "PySAL",
+    "publisher": "PySAL Developers",
+    "url": "https://pysal.org/",
+    "type": "documentation",
+    "difficulty": "intermediate",
+    "access": "free",
+    "language": "en",
+    "summary": "Home page of PySAL, the Python spatial analysis library family: packages for core spatial data structures and weights, exploratory analysis, model estimation and visualisation, with links to installation and user docs.",
+    "tags": [
+      "pysal",
+      "spatial-statistics",
+      "python",
+      "spatial-autocorrelation"
+    ],
+    "ecosystem": [
+      "open-source"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-11",
+    "accessNotes": "Readable without registration. This is a project landing page; the user docs for individual packages are on linked pages that were not inspected."
+  },
+  {
+    "id": "COLORBREWER",
+    "title": "ColorBrewer: Color Advice for Maps",
+    "publisher": "Cynthia Brewer, Mark Harrower and The Pennsylvania State University",
+    "url": "https://colorbrewer2.org/",
+    "type": "interactive",
+    "difficulty": "beginner",
+    "access": "free",
+    "language": "en",
+    "summary": "Interactive tool for choosing map colour schemes: set the number of classes and the data nature (sequential, diverging, qualitative), filter for colourblind-safe or print-friendly options and copy colour codes.",
+    "tags": [
+      "colorbrewer",
+      "cartography",
+      "colour-schemes",
+      "accessibility"
+    ],
+    "ecosystem": [
+      "conceptual"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-11",
+    "accessNotes": "Browser-based; no login seen."
+  },
+  {
+    "id": "RASTERIO",
+    "title": "Rasterio documentation",
+    "publisher": "Rasterio project",
+    "url": "https://rasterio.readthedocs.io/en/stable/",
+    "type": "documentation",
+    "difficulty": "intermediate",
+    "access": "free",
+    "language": "en",
+    "summary": "Documentation for Rasterio, a Python library that reads and writes GeoTIFF and other raster formats as NumPy arrays; covers installation, quickstart, command line, user guide, advanced topics and API reference.",
+    "tags": [
+      "rasterio",
+      "raster",
+      "python",
+      "geotiff",
+      "gdal"
+    ],
+    "ecosystem": [
+      "open-source"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-11",
+    "accessNotes": "Readable without registration. Docs version shown is 1.4.4; the page footer carries a 2018 Mapbox copyright line."
+  },
+  {
+    "id": "NASA-ARSET",
+    "title": "Earth Action - NASA Science",
+    "publisher": "NASA",
+    "url": "https://science.nasa.gov/earth-science/earth-action/",
+    "type": "article",
+    "difficulty": "beginner",
+    "access": "free",
+    "language": "en",
+    "summary": "NASA Science page on the Earth Action programme, which uses Earth observation data for decision-making. It features the ARSET training programme but links out to ARSET material hosted on a separate NASA site.",
+    "tags": [
+      "nasa",
+      "arset",
+      "earth-observation",
+      "remote-sensing",
+      "training"
+    ],
+    "ecosystem": [
+      "conceptual"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-13",
+    "accessNotes": "Opened by the owner on 2026-12-13 and found working (this page only). Page readable without login. The ARSET course material is on a separate NASA host linked from this page and was not visited, so course content, schedule and access terms are unconfirmed."
+  },
+  {
+    "id": "COPERNICUS",
+    "title": "Copernicus Data Space Ecosystem",
+    "publisher": "Copernicus Data Space Ecosystem",
+    "url": "https://dataspace.copernicus.eu/",
+    "type": "dataset",
+    "difficulty": "intermediate",
+    "access": "free-registration",
+    "language": "en",
+    "summary": "Data portal for Copernicus Sentinel missions and related datasets, with a browser viewer, APIs, a STAC browser and processing services such as JupyterLab and openEO, plus documentation and tutorials.",
+    "tags": [
+      "copernicus",
+      "sentinel",
+      "earth-observation",
+      "satellite-imagery",
+      "stac"
+    ],
+    "ecosystem": [
+      "cloud"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-11",
+    "accessNotes": "The page says data and services are free to access and can be explored in the Copernicus Browser straight away; creating an account is offered for fuller functionality. Quotas and terms of individual APIs and processing services were not checked."
+  },
+  {
+    "id": "USGS-LANDSAT",
+    "title": "Landsat Missions",
+    "publisher": "U.S. Geological Survey",
+    "url": "https://www.usgs.gov/landsat-missions",
+    "type": "dataset",
+    "difficulty": "beginner",
+    "access": "free",
+    "language": "en",
+    "summary": "USGS overview of the Landsat programme: continuous land imaging since 1972, product information including Collection 2, and links to tools and portals where archived scenes can be searched and downloaded.",
+    "tags": [
+      "landsat",
+      "usgs",
+      "earth-observation",
+      "satellite-imagery"
+    ],
+    "ecosystem": [
+      "conceptual"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-11",
+    "accessNotes": "Page states archived Landsat products can be downloaded at no charge from various data portals. It does not mention accounts; individual portals may ask for a free login, which was not checked. Plain curl got HTTP 403 from the site's CDN; the page was read through a page-fetch tool."
+  },
+  {
+    "id": "GEE-TUTORIALS",
+    "title": "Google Earth Engine Community Tutorials",
+    "publisher": "Google (Earth Engine community content)",
+    "url": "https://developers.google.com/earth-engine/tutorials",
+    "type": "tutorial",
+    "difficulty": "intermediate",
+    "access": "free-registration",
+    "language": "en",
+    "summary": "Index of Earth Engine tutorials in JavaScript and Python, such as Sentinel-2 cloud masking, MODIS NDVI time series, Sentinel-1 change detection and crop classification; many are contributed by the community.",
+    "tags": [
+      "google-earth-engine",
+      "remote-sensing",
+      "time-series",
+      "classification",
+      "ndvi"
+    ],
+    "ecosystem": [
+      "cloud"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-11",
+    "accessNotes": "The tutorial index loads without login. Running the code needs an Earth Engine-enabled project; the page mentions noncommercial quota tiers (Community Tier is the default for noncommercial projects). Registration steps and commercial pricing are not on this page: commercial use is not free, so check current Earth Engine terms.",
+    "licenseNotes": "Page footer: content licensed under Creative Commons Attribution 4.0, code samples under Apache 2.0, unless noted otherwise."
+  },
+  {
+    "id": "OPENINTRO",
+    "title": "OpenIntro Statistics",
+    "publisher": "OpenIntro",
+    "url": "https://www.openintro.org/book/os/",
+    "type": "book",
+    "difficulty": "beginner",
+    "access": "free",
+    "language": "en",
+    "summary": "Introductory statistics textbook from a nonprofit open-education publisher, aimed at college courses and self-study; the page offers free PDF editions with videos, slides and labs.",
+    "tags": [
+      "statistics",
+      "textbook",
+      "open-education"
+    ],
+    "ecosystem": [
+      "conceptual"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-11",
+    "accessNotes": "The page offers free PDF downloads of the book; printed copies are sold separately. Licence terms were not read."
+  },
+  {
+    "id": "SCIKIT",
+    "title": "scikit-learn User Guide",
+    "publisher": "scikit-learn developers",
+    "url": "https://scikit-learn.org/stable/user_guide.html",
+    "type": "documentation",
+    "difficulty": "intermediate",
+    "access": "free",
+    "language": "en",
+    "summary": "The scikit-learn user guide: supervised and unsupervised learning, model selection and evaluation, and further topics, each with explanations and examples.",
+    "tags": [
+      "scikit-learn",
+      "machine-learning",
+      "python",
+      "model-evaluation"
+    ],
+    "ecosystem": [
+      "open-source"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-11",
+    "accessNotes": "Readable without registration; running examples needs a local Python environment.",
+    "licenseNotes": "Page footer: copyright scikit-learn developers (BSD License)."
+  },
+  {
+    "id": "SKLEARN-CV",
+    "title": "Cross-validation: evaluating estimator performance",
+    "publisher": "scikit-learn developers",
+    "url": "https://scikit-learn.org/stable/modules/cross_validation.html",
+    "type": "documentation",
+    "difficulty": "intermediate",
+    "access": "free",
+    "language": "en",
+    "summary": "scikit-learn guide to cross-validation: why scoring on training data misleads and how K-fold, stratified, group-wise and time-series splitters work. It describes no spatial splitting.",
+    "tags": [
+      "scikit-learn",
+      "cross-validation",
+      "model-evaluation",
+      "data-leakage"
+    ],
+    "ecosystem": [
+      "open-source"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-11",
+    "accessNotes": "Readable without registration; running examples needs a local Python environment.",
+    "licenseNotes": "Page footer: copyright scikit-learn developers (BSD License)."
+  },
+  {
+    "id": "PYTORCH",
+    "title": "PyTorch Tutorials",
+    "publisher": "PyTorch",
+    "url": "https://docs.pytorch.org/tutorials/",
+    "type": "tutorial",
+    "difficulty": "intermediate",
+    "access": "free",
+    "language": "en",
+    "summary": "Official PyTorch tutorials: a learn-the-basics path, a 60-minute introduction, learning by examples and guides on data loading, visualisation and training workflow.",
+    "tags": [
+      "pytorch",
+      "deep-learning",
+      "python",
+      "tutorial"
+    ],
+    "ecosystem": [
+      "open-source"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-11",
+    "accessNotes": "Readable without registration. Running the exercises needs a local Python and PyTorch setup; GPUs may speed up training but their availability depends on the learner."
+  },
+  {
+    "id": "TORCHGEO",
+    "title": "TorchGeo documentation",
+    "publisher": "TorchGeo contributors",
+    "url": "https://docs.torchgeo.org/en/stable/",
+    "type": "documentation",
+    "difficulty": "advanced",
+    "access": "free",
+    "language": "en",
+    "summary": "Documentation landing page for TorchGeo, a PyTorch library with geospatial datasets, samplers, transforms and pre-trained models; includes installation, example usage and links to tutorials and the API reference.",
+    "tags": [
+      "torchgeo",
+      "pytorch",
+      "geospatial-deep-learning",
+      "remote-sensing"
+    ],
+    "ecosystem": [
+      "open-source"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-11",
+    "accessNotes": "Readable without registration. Model training and large datasets typically need GPU and storage supplied by the learner."
+  },
+  {
+    "id": "HF-MODELS",
+    "title": "Models – Hugging Face",
+    "publisher": "Hugging Face",
+    "url": "https://huggingface.co/models",
+    "type": "interactive",
+    "difficulty": "intermediate",
+    "access": "free",
+    "language": "en",
+    "summary": "Searchable catalogue of machine-learning models with filters such as tasks, languages and licences; the place to find pre-trained models, each with its own model page and licence.",
+    "tags": [
+      "hugging-face",
+      "pretrained-models",
+      "model-hub",
+      "licenses"
+    ],
+    "ecosystem": [
+      "cloud"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-11",
+    "accessNotes": "Browsing needs no login. Each model has its own licence and terms (the page offers a Licenses filter); some models may require login or acceptance of terms before download, and the site navigation shows Pricing and Enterprise sections, none of which were reviewed."
+  },
+  {
+    "id": "HF-COURSE",
+    "title": "LLM Course",
+    "publisher": "Hugging Face",
+    "url": "https://huggingface.co/learn/llm-course/",
+    "type": "course",
+    "difficulty": "intermediate",
+    "access": "free",
+    "language": "en",
+    "summary": "Free Hugging Face course on large language models and NLP: how transformers work, using and fine-tuning pre-trained models, tokenizers, datasets, building demos and, in later chapters, reasoning models.",
+    "tags": [
+      "llm",
+      "nlp",
+      "transformers",
+      "fine-tuning",
+      "hugging-face"
+    ],
+    "ecosystem": [
+      "open-source"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-11",
+    "accessNotes": "The course introduction says it is completely free and without ads. Fine-tuning exercises may need GPU compute that the learner supplies (not verified)."
+  },
+  {
+    "id": "MCP-DOC",
+    "title": "What is the Model Context Protocol (MCP)?",
+    "publisher": "Model Context Protocol project",
+    "url": "https://modelcontextprotocol.io/",
+    "type": "documentation",
+    "difficulty": "intermediate",
+    "access": "free",
+    "language": "en",
+    "summary": "Documentation for the Model Context Protocol, an open standard for connecting AI applications to external data, tools and workflows, with architecture, server and client guides, SDKs and a security section.",
+    "tags": [
+      "mcp",
+      "ai-agents",
+      "tool-use",
+      "protocol"
+    ],
+    "ecosystem": [
+      "open-source"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-11",
+    "accessNotes": "Readable without registration. The seed URL redirected to the version-dated docs (2026-07-28, labelled latest); the protocol changes between dated versions."
+  },
+  {
+    "id": "NIST-AI",
+    "title": "SI Risk Management Framework",
+    "publisher": "National Institute of Standards and Technology (NIST)",
+    "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+    "type": "documentation",
+    "difficulty": "intermediate",
+    "access": "free",
+    "language": "en",
+    "summary": "NIST landing page for its AI risk management framework. At check time the title and text read 'SI' (Super Intelligence) and announced a draft 2.0 dated 9 Dec 2026, while still linking AI RMF 1.0 and its Playbook.",
+    "tags": [
+      "nist",
+      "risk-management",
+      "responsible-ai",
+      "ai-governance"
+    ],
+    "ecosystem": [
+      "conceptual"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-13",
+    "accessNotes": "Opened by the owner on 2026-12-13 and found working. Readable without registration. The title, heading and body text consistently say 'SI Risk Management Framework' (Super Intelligence RMF 2.0 draft), while the URL and many link labels still say AI; an automated re-fetch on 2026-12-13 showed the same wording. Check the framework's current name before relying on this record."
+  },
+  {
+    "id": "ADVENTURES-IN-MAPPING",
+    "title": "Adventures In Mapping | John Nelson Maps",
+    "publisher": "John Nelson",
+    "url": "https://adventuresinmapping.com/",
+    "type": "article",
+    "difficulty": "intermediate",
+    "access": "free",
+    "language": "en",
+    "summary": "Blog of map-making tutorials and design ideas, mostly in ArcGIS Pro: animated maps, terrain styling such as hillshade and illuminated (Tanaka) contours, labels and text effects, vector basemap styling, cartograms and layout design.",
+    "tags": [
+      "cartography",
+      "map-design",
+      "arcgis-pro",
+      "animated-maps",
+      "tutorials"
+    ],
+    "ecosystem": [
+      "esri"
+    ],
+    "verification": "verified",
+    "lastVerified": "2026-12-13",
+    "accessNotes": "Opened by the owner on 2026-12-13 and found working. Posts are read on the site without login, paywall or price; the site also offers an email subscription and an RSS feed. Most posts use ArcGIS Pro, which needs an Esri licence to follow along hands-on. Publisher name comes from the site branding only (no About page was seen). No licence statement was seen in the footer. Latest post seen was dated 2026-11-25."
+  }
+]

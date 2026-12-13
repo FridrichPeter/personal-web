@@ -1,0 +1,366 @@
+{
+  "version": 1,
+  "notes": "Choose any area of interest, including rural regions. The city name is optional and is kept only in your browser. Use the bundled synthetic fixtures when real data is unavailable.",
+  "milestones": [
+    {
+      "id": "P01",
+      "title": "Explore your area",
+      "summary": "Choose an area and make your first documented map.",
+      "stationIds": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06"
+      ],
+      "stationMode": "all",
+      "optional": false,
+      "deliverables": [
+        "Problem statement for your area of interest",
+        "Dataset inventory (source, licence, CRS, date)",
+        "A first map with legend and attribution"
+      ],
+      "selfCheck": [
+        "Every dataset in the inventory states its licence and CRS",
+        "The map has a legend, scale and data attribution",
+        "Someone else can tell what question the map answers"
+      ],
+      "datasetIds": [
+        "osm-extract",
+        "natural-earth",
+        "local-open-data"
+      ]
+    },
+    {
+      "id": "P02",
+      "title": "Spatial analysis",
+      "summary": "Answer one spatial question and document how reliable the answer is.",
+      "stationIds": [
+        "F07",
+        "F08",
+        "A01",
+        "A05"
+      ],
+      "stationMode": "all",
+      "optional": false,
+      "deliverables": [
+        "Methodology and QA report",
+        "An accessibility map",
+        "A short explanation of the distance metric and its uncertainty"
+      ],
+      "selfCheck": [
+        "The report lists the QA checks run and what they found",
+        "The distance metric is named and its limits are stated",
+        "The result can be re-created from the written method"
+      ],
+      "datasetIds": [
+        "osm-extract",
+        "local-open-data",
+        "synthetic-city"
+      ]
+    },
+    {
+      "id": "P03",
+      "title": "Automate",
+      "summary": "Turn the analysis into a tool someone else can run.",
+      "stationIds": [
+        "D01",
+        "D02",
+        "D03",
+        "D05"
+      ],
+      "stationMode": "all",
+      "optional": false,
+      "deliverables": [
+        "A repeatable Python tool",
+        "README with usage and assumptions",
+        "Tests and an error report",
+        "Git history showing the work in steps"
+      ],
+      "selfCheck": [
+        "No absolute local paths and no private datasets in the repository",
+        "A fresh clone runs from the README alone",
+        "The tool fails with a readable message on bad input"
+      ],
+      "datasetIds": [
+        "synthetic-city"
+      ]
+    },
+    {
+      "id": "P04",
+      "title": "Spatial database",
+      "summary": "Move your data into PostgreSQL/PostGIS and query it properly.",
+      "stationIds": [
+        "E01",
+        "E02",
+        "E03",
+        "E04"
+      ],
+      "stationMode": "all",
+      "optional": false,
+      "deliverables": [
+        "SQL schema, load and query files",
+        "Spatial indexes",
+        "A reproducible query-plan comparison"
+      ],
+      "selfCheck": [
+        "The database can be rebuilt from the files alone",
+        "A query plan shows the effect of the index",
+        "Every query states its CRS assumptions"
+      ],
+      "datasetIds": [
+        "osm-extract",
+        "synthetic-city"
+      ]
+    },
+    {
+      "id": "P05",
+      "title": "Analyze environment",
+      "summary": "Optional branch: measure environmental change from satellite imagery.",
+      "stationIds": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R07"
+      ],
+      "stationMode": "all",
+      "optional": true,
+      "deliverables": [
+        "A raster workflow",
+        "NDVI or change results",
+        "A note on cloud and no-data treatment and how results were validated"
+      ],
+      "selfCheck": [
+        "Cloud and no-data pixels are handled explicitly",
+        "Results are checked against an independent reference",
+        "Scene dates, product level and terms are recorded"
+      ],
+      "datasetIds": [
+        "sentinel",
+        "landsat"
+      ]
+    },
+    {
+      "id": "P06",
+      "title": "Build application",
+      "summary": "Publish your analysis as a web application.",
+      "stationIds": [
+        "D06",
+        "D07",
+        "D08",
+        "D09",
+        "D10",
+        "D11"
+      ],
+      "stationMode": "all",
+      "optional": false,
+      "deliverables": [
+        "An accessible, responsive map",
+        "Documented API if one is used",
+        "Sample data",
+        "Tests and screenshots"
+      ],
+      "selfCheck": [
+        "The map is usable with keyboard only and on a phone",
+        "Sample data and setup steps are included",
+        "Automated tests run in one command"
+      ],
+      "datasetIds": [
+        "synthetic-city",
+        "osm-extract"
+      ]
+    },
+    {
+      "id": "P07",
+      "title": "Publish portfolio",
+      "summary": "Share your best result with approved hosting and honest documentation.",
+      "stationIds": [
+        "A07",
+        "D11",
+        "E10",
+        "U08",
+        "R08",
+        "AI08"
+      ],
+      "stationMode": "any",
+      "optional": false,
+      "deliverables": [
+        "Public-safe repository or report",
+        "README and methodology",
+        "Data licences and limitations",
+        "Demo link or screenshots"
+      ],
+      "selfCheck": [
+        "Nothing private, personal or client-confidential is included",
+        "Data licences and attributions are stated",
+        "Limitations are written down, not hidden"
+      ],
+      "datasetIds": []
+    }
+  ],
+  "capstones": [
+    {
+      "id": "CAP-M0",
+      "lineId": "M0",
+      "title": "First well-documented map",
+      "stationIds": [
+        "F06",
+        "F08"
+      ],
+      "summary": "A small map whose sources, CRS and limitations are written down.",
+      "deliverables": [
+        "Map with legend and attribution",
+        "Source and CRS notes"
+      ],
+      "successCriteria": [
+        "Every layer is traceable to a source",
+        "Known data-quality issues are listed"
+      ],
+      "datasetIds": [
+        "natural-earth",
+        "osm-extract"
+      ]
+    },
+    {
+      "id": "CAP-M1",
+      "lineId": "M1",
+      "title": "Accessibility report",
+      "stationIds": [
+        "A07"
+      ],
+      "summary": "Measure and communicate access to services for an area.",
+      "deliverables": [
+        "Analytical report",
+        "Accessibility map",
+        "Methods and uncertainty section"
+      ],
+      "successCriteria": [
+        "Method is reproducible",
+        "Maps follow cartographic good practice",
+        "Uncertainty is stated"
+      ],
+      "datasetIds": [
+        "osm-extract",
+        "local-open-data"
+      ]
+    },
+    {
+      "id": "CAP-M2",
+      "lineId": "M2",
+      "title": "Interactive city explorer",
+      "stationIds": [
+        "D11"
+      ],
+      "summary": "A small, tested web map application for a place you choose.",
+      "deliverables": [
+        "Deployed or locally runnable app",
+        "Tests",
+        "README with architecture notes"
+      ],
+      "successCriteria": [
+        "Keyboard accessible",
+        "Tests pass in one command",
+        "Data licences are stated"
+      ],
+      "datasetIds": [
+        "osm-extract",
+        "synthetic-city"
+      ]
+    },
+    {
+      "id": "CAP-M3",
+      "lineId": "M3",
+      "title": "Production-style ETL pipeline",
+      "stationIds": [
+        "E10"
+      ],
+      "summary": "A reproducible pipeline that loads, validates and publishes spatial data.",
+      "deliverables": [
+        "Pipeline code and schedule notes",
+        "Validation report",
+        "Operational runbook"
+      ],
+      "successCriteria": [
+        "Re-runs are idempotent",
+        "Validation failures are reported, not hidden",
+        "Schema changes are versioned"
+      ],
+      "datasetIds": [
+        "synthetic-city",
+        "osm-extract"
+      ]
+    },
+    {
+      "id": "CAP-M4",
+      "lineId": "M4",
+      "title": "Synthetic utility migration with trace and QA report",
+      "stationIds": [
+        "U08"
+      ],
+      "summary": "Migrate a small synthetic network inventory and report trace and QA results.",
+      "deliverables": [
+        "Mapping and migration scripts",
+        "Trace results",
+        "QA report listing every defect found"
+      ],
+      "successCriteria": [
+        "All deliberate defects are found and explained",
+        "Connectivity and containment are validated",
+        "Simplifications of the teaching model are stated"
+      ],
+      "datasetIds": [
+        "synthetic-utility"
+      ]
+    },
+    {
+      "id": "CAP-M5",
+      "lineId": "M5",
+      "title": "EO time series with validation",
+      "stationIds": [
+        "R08"
+      ],
+      "summary": "Build a satellite time series and check it against independent data.",
+      "deliverables": [
+        "Time-series workflow",
+        "Validation results",
+        "Limitations note"
+      ],
+      "successCriteria": [
+        "Clouds and gaps are handled explicitly",
+        "Validation uses independent reference data",
+        "Scene metadata is recorded"
+      ],
+      "datasetIds": [
+        "sentinel",
+        "landsat"
+      ]
+    },
+    {
+      "id": "CAP-M6",
+      "lineId": "M6",
+      "title": "Spatial ML evaluation with blocked validation",
+      "stationIds": [
+        "AI03",
+        "AI08"
+      ],
+      "summary": "Train and honestly evaluate a spatial model.",
+      "deliverables": [
+        "Baseline and model comparison",
+        "Blocked or spatial cross-validation results",
+        "Model limitations and responsible-use note"
+      ],
+      "successCriteria": [
+        "Leakage between train and test is addressed",
+        "A simple baseline is reported",
+        "Uncertainty and failure cases are shown"
+      ],
+      "datasetIds": [
+        "local-open-data",
+        "sentinel"
+      ]
+    }
+  ]
+}

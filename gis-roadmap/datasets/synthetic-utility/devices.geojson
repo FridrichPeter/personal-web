@@ -1,0 +1,32 @@
+{
+  "type": "FeatureCollection",
+  "name": "synthetic-utility devices",
+  "synthetic": true,
+  "description": "SYNTHETIC DATA. Fictional toy network inventory; not a real network and not a vendor data model. WGS 84 (EPSG:4326), lon/lat in degrees, GeoJSON per RFC 7946.",
+  "features": [
+    {"type":"Feature","properties":{"device_id":"CO-01","device_type":"central-office","status":"in-service"},"geometry":{"type":"Point","coordinates":[2.988322,0.0]}},
+    {"type":"Feature","properties":{"device_id":"CAB-01","device_type":"cabinet","status":"in-service"},"geometry":{"type":"Point","coordinates":[2.992364,0.004703]}},
+    {"type":"Feature","properties":{"device_id":"CAB-02","device_type":"cabinet","status":"in-service"},"geometry":{"type":"Point","coordinates":[2.992364,0.0]}},
+    {"type":"Feature","properties":{"device_id":"CAB-03","device_type":"cabinet","status":"in-service"},"geometry":{"type":"Point","coordinates":[2.992364,-0.004703]}},
+    {"type":"Feature","properties":{"device_id":"CL-01","device_type":"closure","status":"in-service"},"geometry":{"type":"Point","coordinates":[2.997305,0.006331]}},
+    {"type":"Feature","properties":{"device_id":"CL-02","device_type":"closure","status":"in-service"},"geometry":{"type":"Point","coordinates":[2.997305,0.002713]}},
+    {"type":"Feature","properties":{"device_id":"CL-03","device_type":"closure","status":"in-service"},"geometry":{"type":"Point","coordinates":[2.997305,0.001085]}},
+    {"type":"Feature","properties":{"device_id":"CL-04","device_type":"closure","status":"in-service"},"geometry":{"type":"Point","coordinates":[2.997305,-0.001085]}},
+    {"type":"Feature","properties":{"device_id":"CL-05","device_type":"closure","status":"in-service"},"geometry":{"type":"Point","coordinates":[2.997305,-0.003617]}},
+    {"type":"Feature","properties":{"device_id":"CL-06","device_type":"closure","status":"in-service"},"geometry":{"type":"Point","coordinates":[3.002695,-0.003798]}},
+    {"type":"Feature","properties":{"device_id":"TERM-01","device_type":"terminal","status":"in-service"},"geometry":{"type":"Point","coordinates":[2.997305,0.004522]}},
+    {"type":"Feature","properties":{"device_id":"TERM-02","device_type":"terminal","status":"in-service"},"geometry":{"type":"Point","coordinates":[3.002695,0.007054]}},
+    {"type":"Feature","properties":{"device_id":"TERM-03","device_type":"terminal","status":"in-service"},"geometry":{"type":"Point","coordinates":[3.002695,0.005788]}},
+    {"type":"Feature","properties":{"device_id":"TERM-04","device_type":"terminal","status":"in-service"},"geometry":{"type":"Point","coordinates":[3.002695,0.004703]}},
+    {"type":"Feature","properties":{"device_id":"TERM-05","device_type":"terminal","status":"in-service"},"geometry":{"type":"Point","coordinates":[3.002695,0.003256]}},
+    {"type":"Feature","properties":{"device_id":"TERM-06","device_type":"terminal","status":"in-service"},"geometry":{"type":"Point","coordinates":[3.002695,0.00217]}},
+    {"type":"Feature","properties":{"device_id":"TERM-07","device_type":"terminal","status":"in-service"},"geometry":{"type":"Point","coordinates":[3.002695,0.001266]}},
+    {"type":"Feature","properties":{"device_id":"TERM-08","device_type":"terminal","status":"in-service"},"geometry":{"type":"Point","coordinates":[3.002695,0.000362]}},
+    {"type":"Feature","properties":{"device_id":"TERM-09","device_type":"","status":"in-service"},"geometry":{"type":"Point","coordinates":[3.002695,-0.000543]}},
+    {"type":"Feature","properties":{"device_id":"TERM-10","device_type":"terminal","status":"in-service"},"geometry":{"type":"Point","coordinates":[3.002695,-0.001537]}},
+    {"type":"Feature","properties":{"device_id":"TERM-11","device_type":"terminal","status":"planned"},"geometry":{"type":"Point","coordinates":[3.002695,-0.002442]}},
+    {"type":"Feature","properties":{"device_id":"TERM-12","device_type":"terminal","status":"in-service"},"geometry":{"type":"Point","coordinates":[2.997305,-0.00615]}},
+    {"type":"Feature","properties":{"device_id":"TERM-13","device_type":"terminal","status":"in-service"},"geometry":{"type":"Point","coordinates":[3.002695,-0.005064]}},
+    {"type":"Feature","properties":{"device_id":"TERM-14","device_type":"terminal","status":"planned"},"geometry":{"type":"Point","coordinates":[3.008085,-0.003798]}}
+  ]
+}

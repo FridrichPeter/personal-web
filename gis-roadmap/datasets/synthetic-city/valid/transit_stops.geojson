@@ -1,0 +1,20 @@
+{
+  "type": "FeatureCollection",
+  "name": "synthetic-city transit stops (valid)",
+  "synthetic": true,
+  "description": "SYNTHETIC DATA, valid sample. 12 bus and tram stops on the road network. Fictional and original; not a real place. WGS 84 (EPSG:4326), lon/lat in degrees, GeoJSON per RFC 7946. See the README in this dataset folder.",
+  "features": [
+    {"type":"Feature","properties":{"stop_id":"S01","name":"Willow Gate","mode":"tram"},"geometry":{"type":"Point","coordinates":[2.990662,-0.002473]}},
+    {"type":"Feature","properties":{"stop_id":"S02","name":"Aspen Row","mode":"tram"},"geometry":{"type":"Point","coordinates":[2.99541,-0.002419]}},
+    {"type":"Feature","properties":{"stop_id":"S03","name":"Central Hall","mode":"tram"},"geometry":{"type":"Point","coordinates":[2.999951,-0.002302]}},
+    {"type":"Feature","properties":{"stop_id":"S04","name":"Maple Row","mode":"tram"},"geometry":{"type":"Point","coordinates":[3.00471,-0.002351]}},
+    {"type":"Feature","properties":{"stop_id":"S05","name":"Poplar Gate","mode":"tram"},"geometry":{"type":"Point","coordinates":[3.009338,-0.002378]}},
+    {"type":"Feature","properties":{"stop_id":"S06","name":"Southfield","mode":"bus"},"geometry":{"type":"Point","coordinates":[2.997494,-0.004654]}},
+    {"type":"Feature","properties":{"stop_id":"S07","name":"Northfield","mode":"bus"},"geometry":{"type":"Point","coordinates":[2.997866,0.004687]}},
+    {"type":"Feature","properties":{"stop_id":"S08","name":"Harbour West","mode":"bus"},"geometry":{"type":"Point","coordinates":[2.995089,0.00241]}},
+    {"type":"Feature","properties":{"stop_id":"S09","name":"Harbour East","mode":"bus"},"geometry":{"type":"Point","coordinates":[3.004975,0.002241]}},
+    {"type":"Feature","properties":{"stop_id":"S10","name":"Alder Yard","mode":"bus"},"geometry":{"type":"Point","coordinates":[2.999874,-0.007113]}},
+    {"type":"Feature","properties":{"stop_id":"S11","name":"Cedar North","mode":"bus"},"geometry":{"type":"Point","coordinates":[3.000117,0.006959]}},
+    {"type":"Feature","properties":{"stop_id":"S12","name":"Poplar Mill","mode":"bus"},"geometry":{"type":"Point","coordinates":[3.00711,-5e-06]}}
+  ]
+}

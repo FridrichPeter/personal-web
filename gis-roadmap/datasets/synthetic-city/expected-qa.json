@@ -1,0 +1,166 @@
+{
+  "name": "synthetic-city expected QA results",
+  "synthetic": true,
+  "dataset": "synthetic-city",
+  "description": "Expected counts for the deliberate defects in the defective files of synthetic-city. Paths are relative to the dataset folder.",
+  "crs": "EPSG:4326",
+  "studyExtent": {
+    "crs": "EPSG:4326",
+    "minLon": 2.9865,
+    "minLat": -0.009,
+    "maxLon": 3.0135,
+    "maxLat": 0.009,
+    "approxSizeMetres": {
+      "east_west": 3006,
+      "north_south": 1990
+    },
+    "projectedCrs": "EPSG:32631",
+    "projectedBounds": {
+      "minEasting": 498497,
+      "maxEasting": 501503,
+      "minNorthing": -995,
+      "maxNorthing": 995
+    }
+  },
+  "featureCounts": {
+    "valid/buildings.geojson": 60,
+    "valid/roads.geojson": 36,
+    "valid/parks.geojson": 6,
+    "valid/transit_stops.geojson": 12,
+    "defective/buildings_defects.geojson": 63,
+    "defective/roads_defects.geojson": 36,
+    "defective/transit_stops_defects.geojson": 12,
+    "crs-samples/stops_lonlat.csv": 12,
+    "crs-samples/stops_utm31n.csv": 12
+  },
+  "checks": [
+    {
+      "id": "BLD-01",
+      "file": "defective/buildings_defects.geojson",
+      "check": "invalid_geometry",
+      "description": "Polygons with a self-intersecting ring (bow-tie)",
+      "expectedCount": 4
+    },
+    {
+      "id": "BLD-02",
+      "file": "defective/buildings_defects.geojson",
+      "check": "duplicate_building_id",
+      "description": "building_id values used by more than one row (3 extra rows re-use existing IDs)",
+      "expectedCount": 3
+    },
+    {
+      "id": "BLD-03",
+      "file": "defective/buildings_defects.geojson",
+      "check": "missing_use",
+      "description": "Features whose use is NULL or absent",
+      "expectedCount": 5
+    },
+    {
+      "id": "BLD-04",
+      "file": "defective/buildings_defects.geojson",
+      "check": "non_positive_levels",
+      "description": "Features with levels <= 0",
+      "expectedCount": 2
+    },
+    {
+      "id": "BLD-05",
+      "file": "defective/buildings_defects.geojson",
+      "check": "overlap_over_50_percent",
+      "description": "Features that overlap another building by more than 50 % of their own area (valid polygons only)",
+      "expectedCount": 2
+    },
+    {
+      "id": "RD-01",
+      "file": "defective/roads_defects.geojson",
+      "check": "zero_length_line",
+      "description": "LineStrings of zero length (all vertices identical)",
+      "expectedCount": 2
+    },
+    {
+      "id": "RD-02",
+      "file": "defective/roads_defects.geojson",
+      "check": "dangling_end_under_1m",
+      "description": "End points that touch no other road but lie less than 1 m from one (undershoot)",
+      "expectedCount": 3
+    },
+    {
+      "id": "RD-03",
+      "file": "defective/roads_defects.geojson",
+      "check": "duplicate_geometry",
+      "description": "Redundant copies of an identical geometry (same vertices, either direction); equals the number of duplicate groups",
+      "expectedCount": 2
+    },
+    {
+      "id": "RD-04",
+      "file": "defective/roads_defects.geojson",
+      "check": "class_not_allowed",
+      "description": "Features whose class is not primary, secondary, residential or path",
+      "expectedCount": 1
+    },
+    {
+      "id": "STP-01",
+      "file": "defective/transit_stops_defects.geojson",
+      "check": "outside_extent",
+      "description": "Stops outside the study extent (lon/lat swapped)",
+      "expectedCount": 2
+    },
+    {
+      "id": "STP-02",
+      "file": "defective/transit_stops_defects.geojson",
+      "check": "duplicate_stop_id",
+      "description": "stop_id values used by more than one stop",
+      "expectedCount": 1
+    }
+  ],
+  "affectedFeatures": {
+    "BLD-01": [
+      "B004",
+      "B018",
+      "B027",
+      "B037"
+    ],
+    "BLD-02": [
+      "B035",
+      "B043",
+      "B060"
+    ],
+    "BLD-03": [
+      "B017",
+      "B045",
+      "B047",
+      "B050",
+      "B051"
+    ],
+    "BLD-04": [
+      "B009",
+      "B019"
+    ],
+    "BLD-05": [
+      "B006",
+      "B020"
+    ],
+    "RD-01": [
+      "R014",
+      "R027"
+    ],
+    "RD-02": [
+      "R024",
+      "R028",
+      "R029"
+    ],
+    "RD-03": [
+      "R019",
+      "R025"
+    ],
+    "RD-04": [
+      "R020"
+    ],
+    "STP-01": [
+      "S04",
+      "S09"
+    ],
+    "STP-02": [
+      "S07"
+    ]
+  }
+}
